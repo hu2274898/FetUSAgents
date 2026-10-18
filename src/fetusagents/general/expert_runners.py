@@ -35,12 +35,14 @@ from ..core.biometry import (
     parse_pixel_size_csv,
 )
 from ..core.image_utils import (
+    _agent_outputs_dir,
     _apply_postprocess,
     _compute_ellipse_residual,
     _load_mask_binary_cv2,
     _majority_voting,
     _mask_to_raw_array,
     _safe_load_pil,
+    _save_binary_mask,
 )
 from ..core.label_normalize import (
     normalize_brain_subplane,
@@ -623,6 +625,7 @@ async def run_stomach_seg_expert(case_dir: str, vignette: str) -> Dict[str, Any]
 
     min_ratio = float(os.environ.get("AGENT_STOMACH_MIN_RATIO", "0.001"))
     min_area = int(os.environ.get("AGENT_STOMACH_MIN_AREA", "50"))
+    fused_dir = _agent_outputs_dir("stomach_segmentation", "fusion", case_dir)
 
     final_results: Dict[str, Dict[str, Any]] = {}
     all_files = sorted(set(result1.per_image.keys()) | set(result2.per_image.keys()) | set(result3.per_image.keys()))
@@ -640,9 +643,15 @@ async def run_stomach_seg_expert(case_dir: str, vignette: str) -> Dict[str, Any]
         m1 = _mask_to_raw_array(p1, raw_img, preprocess="pad_square")
         m2 = _mask_to_raw_array(p2, raw_img, preprocess="resize_direct")
         m3 = _mask_to_raw_array(p3, raw_img, preprocess="resize_direct")
-        available = [m for m in [m1, m2, m3] if m is not None]
+        # Apply the same cleanup to both fused masks and fallback candidates.
+        c1 = _apply_postprocess(m1, min_area=min_area)
+        c2 = _apply_postprocess(m2, min_area=min_area)
+        c3 = _apply_postprocess(m3, min_area=min_area)
+        available = [m for m in [c1, c2, c3] if m is not None]
 
         final_mask_path = None
+        final_mask = None
+        selected_source = "none"
         decision_note = "no_mask_available"
         total_pixels = float(raw_img.size[0] * raw_img.size[1]) if raw_img is not None else 1.0
         if raw_img is not None and available:
@@ -650,30 +659,46 @@ async def run_stomach_seg_expert(case_dir: str, vignette: str) -> Dict[str, Any]
             base = _apply_postprocess(base, min_area=min_area)
             base_ratio = 0.0 if base is None else float(base.sum()) / total_pixels
             if base is not None and base_ratio >= min_ratio:
-                final_mask_path = p2 or p3 or p1
+                final_mask = base
+                selected_source = "majority"
                 decision_note = "majority_minpass"
-        if final_mask_path is None:
-            r3_ratio = 0.0 if m3 is None else float(m3.sum()) / total_pixels
-            r2_ratio = 0.0 if m2 is None else float(m2.sum()) / total_pixels
-            r1_ratio = 0.0 if m1 is None else float(m1.sum()) / total_pixels
-            if p3 and r3_ratio >= min_ratio:
-                final_mask_path = p3
+        if final_mask is None:
+            r3_ratio = 0.0 if c3 is None else float(c3.sum()) / total_pixels
+            r2_ratio = 0.0 if c2 is None else float(c2.sum()) / total_pixels
+            r1_ratio = 0.0 if c1 is None else float(c1.sum()) / total_pixels
+            if c3 is not None and r3_ratio >= min_ratio:
+                final_mask = c3
+                selected_source = "tool3"
                 decision_note = "fallback_tool3"
-            elif p2 and r2_ratio >= min_ratio:
-                final_mask_path = p2
+            elif c2 is not None and r2_ratio >= min_ratio:
+                final_mask = c2
+                selected_source = "tool2"
                 decision_note = "fallback_tool2"
-            elif p1 and r1_ratio >= min_ratio:
-                final_mask_path = p1
+            elif c1 is not None and r1_ratio >= min_ratio:
+                final_mask = c1
+                selected_source = "tool1"
                 decision_note = "fallback_tool1"
             else:
-                final_mask_path = p3 or p2 or p1
-                decision_note = "fallback_tool3_default"
+                if c3 is not None:
+                    final_mask, selected_source = c3, "tool3_default"
+                elif c2 is not None:
+                    final_mask, selected_source = c2, "tool2_default"
+                elif c1 is not None:
+                    final_mask, selected_source = c1, "tool1_default"
+                if selected_source != "none":
+                    decision_note = f"fallback_{selected_source}"
+
+        if final_mask is not None:
+            stem = os.path.splitext(os.path.basename(fname))[0]
+            output_path = os.path.join(fused_dir, f"{stem}_{selected_source}.png")
+            final_mask_path = _save_binary_mask(final_mask, output_path)
 
         final_results[fname] = {
             "tool1": p1,
             "tool2": p2,
             "tool3": p3,
             "recommended_mask": final_mask_path,
+            "selected_source": selected_source,
             "note": decision_note,
         }
 
@@ -683,12 +708,14 @@ async def run_stomach_seg_expert(case_dir: str, vignette: str) -> Dict[str, Any]
         note = str(fr.get("note") or "")
         if note == "majority_minpass":
             cnote = "Majority mask passed shape-prior threshold"
-        elif note.startswith("fallback_tool3"):
+        elif note == "fallback_tool3":
             cnote = "Fallback to tool3 per tiered rule"
         elif note == "fallback_tool2":
             cnote = "Fallback to tool2 per tiered rule"
         elif note == "fallback_tool1":
             cnote = "Fallback to tool1 per tiered rule"
+        elif note.startswith("fallback_tool") and note.endswith("_default"):
+            cnote = "All masks were below threshold; returned the highest-priority cleaned fallback"
         else:
             cnote = "Limited/invalid masks; fallback path used"
         structured[fname] = {
@@ -706,6 +733,7 @@ async def run_stomach_seg_expert(case_dir: str, vignette: str) -> Dict[str, Any]
                 "min_ratio": min_ratio,
                 "min_area": min_area,
                 "fallback_order": ["tool3", "tool2", "tool1"],
+                "postprocess": "largest_connected_component",
             },
         },
         ensure_ascii=False,
@@ -793,5 +821,3 @@ async def run_abdomen_seg_expert(case_dir: str, vignette: str) -> Dict[str, Any]
         },
         "expert_text": text,
     }
-
-

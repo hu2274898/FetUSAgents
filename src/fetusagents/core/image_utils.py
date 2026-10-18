@@ -201,15 +201,21 @@ def _dice_masks(a: Optional[Any], b: Optional[Any]) -> Optional[float]:
 
 
 def _majority_voting(masks: List[Any]) -> Optional[Any]:
+    """Return the strict per-pixel majority of all available masks.
+
+    For an even number of masks, a tie is background.  In particular,
+    two available masks must both mark a pixel as foreground; this avoids
+    the two-mask case degenerating into a union.
+    """
     if np is None:
         return None
-    valid = [m for m in masks if m is not None]
+    valid = [(m > 0).astype("uint8") for m in masks if m is not None]
     if not valid:
         return None
     if len(valid) == 1:
         return valid[0].copy()
     stacked = np.stack(valid, axis=0)  # type: ignore[arg-type]
-    thr = len(valid) / 2.0
+    thr = len(valid) // 2 + 1
     return (stacked.sum(axis=0) >= thr).astype("uint8")
 
 
@@ -232,6 +238,20 @@ def _apply_postprocess(mask: Optional[Any], min_area: int = 50) -> Optional[Any]
     if mask is None:
         return None
     return _keep_largest_component(mask, min_area=min_area)
+
+
+def _save_binary_mask(mask: Optional[Any], output_path: str) -> Optional[str]:
+    """Save a binary mask as an 8-bit PNG and return its path."""
+    if np is None or mask is None:
+        return None
+    try:
+        output = Path(output_path)
+        output.parent.mkdir(parents=True, exist_ok=True)
+        binary = ((mask > 0).astype("uint8") * 255)
+        PILImage.fromarray(binary, mode="L").save(output)
+        return str(output)
+    except Exception:
+        return None
 
 
 def _compute_ellipse_residual(mask: Optional[Any]) -> float:

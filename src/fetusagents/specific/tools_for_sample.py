@@ -50,7 +50,7 @@ from .parsers import (
 )
 
 # Shared mask / image helpers (one source of truth in ``core``).
-from ..core.image_utils import _mask_to_raw_array, _safe_load_pil
+from ..core.image_utils import _apply_postprocess, _mask_to_raw_array, _safe_load_pil
 from ..core.biometry import _ac_mm_from_mask_array
 
 
@@ -722,8 +722,15 @@ def run_stomach_volume_pixel_tool_for_sample(sample: VQASample) -> ToolDecision:
 
         total_pixels = float(raw_img.size[0] * raw_img.size[1]) if raw_img is not None else 1.0
         min_ratio = float(os.environ.get("AGENT_STOMACH_MIN_RATIO", "0.001"))
+        min_area = int(os.environ.get("AGENT_STOMACH_MIN_AREA", "50"))
 
-        base = _majority_vote_masks([m1, m2, m3])
+        # Use the same cleanup policy as the general stomach-segmentation path.
+        c1 = _apply_postprocess(m1, min_area=min_area)
+        c2 = _apply_postprocess(m2, min_area=min_area)
+        c3 = _apply_postprocess(m3, min_area=min_area)
+
+        base = _majority_vote_masks([c1, c2, c3])
+        base = _apply_postprocess(base, min_area=min_area)
         base_ratio = 0.0 if base is None else float(base.sum()) / total_pixels
 
         if base is not None and base_ratio >= min_ratio:
@@ -731,33 +738,33 @@ def run_stomach_volume_pixel_tool_for_sample(sample: VQASample) -> ToolDecision:
             source = "majority_vote"
             note = "majority-vote stomach mask passed min_ratio threshold"
         else:
-            ratio3 = 0.0 if m3 is None else float(m3.sum()) / total_pixels
-            ratio2 = 0.0 if m2 is None else float(m2.sum()) / total_pixels
-            ratio1 = 0.0 if m1 is None else float(m1.sum()) / total_pixels
+            ratio3 = 0.0 if c3 is None else float(c3.sum()) / total_pixels
+            ratio2 = 0.0 if c2 is None else float(c2.sum()) / total_pixels
+            ratio1 = 0.0 if c1 is None else float(c1.sum()) / total_pixels
 
-            if m3 is not None and ratio3 >= min_ratio:
-                final_mask = m3
+            if c3 is not None and ratio3 >= min_ratio:
+                final_mask = c3
                 source = "tool3"
                 note = "fallback to stomach nnUNet mask"
-            elif m2 is not None and ratio2 >= min_ratio:
-                final_mask = m2
+            elif c2 is not None and ratio2 >= min_ratio:
+                final_mask = c2
                 source = "tool2"
                 note = "fallback to stomach fetalclip+samus mask"
-            elif m1 is not None and ratio1 >= min_ratio:
-                final_mask = m1
+            elif c1 is not None and ratio1 >= min_ratio:
+                final_mask = c1
                 source = "tool1"
                 note = "fallback to stomach fetalclip mask"
             else:
-                if m3 is not None:
-                    final_mask = m3
+                if c3 is not None:
+                    final_mask = c3
                     source = "tool3_default"
                     note = "all masks below threshold, default to tool3"
-                elif m2 is not None:
-                    final_mask = m2
+                elif c2 is not None:
+                    final_mask = c2
                     source = "tool2_default"
                     note = "all masks below threshold, default to tool2"
-                elif m1 is not None:
-                    final_mask = m1
+                elif c1 is not None:
+                    final_mask = c1
                     source = "tool1_default"
                     note = "all masks below threshold, default to tool1"
 
@@ -787,6 +794,8 @@ def run_stomach_volume_pixel_tool_for_sample(sample: VQASample) -> ToolDecision:
                 "tool3_mask_path": p3,
                 "selected_source": source,
                 "pred_pixel": pred_pixel,
+                "postprocess": "largest_connected_component",
+                "min_area": min_area,
                 "option_map": option_map,
                 "note": note,
             },

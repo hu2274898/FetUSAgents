@@ -301,13 +301,14 @@ def _stomach_area_pixel_from_mask_array(mask: Optional[Any]) -> Optional[float]:
         return None
 
 def _majority_vote_masks(masks: List[Any]) -> Optional[Any]:
+    """Return strict per-pixel majority; ties are treated as background."""
     if np is None:
         return None
-    valid = [m.astype("uint8") for m in masks if m is not None]
+    valid = [(m > 0).astype("uint8") for m in masks if m is not None]
     if not valid:
         return None
     if len(valid) == 1:
         return valid[0]
     stack = np.stack(valid, axis=0)
-    thr = len(valid) / 2.0
+    thr = len(valid) // 2 + 1
     return (stack.sum(axis=0) >= thr).astype("uint8")

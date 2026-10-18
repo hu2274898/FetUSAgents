@@ -71,6 +71,7 @@ from .image_utils import (
     _mask_to_raw_array,
     _pil_to_agimage,
     _safe_load_pil,
+    _save_binary_mask,
 )
 
 # Parsing helpers
@@ -137,7 +138,7 @@ __all__ = [
     "_concat_side_by_side", "_dice_masks", "_keep_largest_component",
     "_load_mask_binary_cv2", "_majority_voting", "_make_overlay",
     "_make_single_image_case_dir", "_make_square_pil", "_mask_to_raw_array",
-    "_pil_to_agimage", "_safe_load_pil",
+    "_pil_to_agimage", "_safe_load_pil", "_save_binary_mask",
     # parsing
     "_is_video_summary_request", "_normalize_video_plane_label",
     "_parse_filename_colon_text", "_parse_filename_colon_value",
