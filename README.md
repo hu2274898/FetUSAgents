@@ -16,13 +16,31 @@
 
 | Task | Training Data | Test Data | VQA |
 |------|---------------|-----------|-----|
-| AC Estimation | [ACOUSLIC-AI](https://acouslic-ai.grand-challenge.org/overview-and-goals/) | [AC-Data](https://github.com/vahidashkani/Fast-U-Net/tree/main) | [VQA](https://github.com/hu2274898/FetUSAgents/blob/main/FetUS-VQA/vqa_ac_estimation.json) |
+| AC Estimation | [ACOUSLIC-AI](https://acouslic-ai.grand-challenge.org/overview-and-goals/) | [AC-Data](https://github.com/vahidashkani/Fast-U-Net/tree/main) | [Millimeters](FetUS-VQA/vqa_ac_estimation_mm.json) · [Pixels](FetUS-VQA/vqa_ac_estimation.json) |
 | AoP Estimation | [PSFHS](https://zenodo.org/records/10969427) | [JNU-IFM](https://figshare.com/articles/dataset/JNU-IFM/14371652) | [VQA](https://github.com/hu2274898/FetUSAgents/blob/main/FetUS-VQA/vqa_aop_estimation.json) |
 | Brain Sub-plane Classification | [FETAL PLANES DB](https://zenodo.org/records/3904280) | [Brain-Data](https://zenodo.org/records/14093338) | [VQA_Binary](https://github.com/hu2274898/FetUSAgents/blob/main/FetUS-VQA/vqa_brain_subplane_binary.json) & [VQA_Multi](https://github.com/hu2274898/FetUSAgents/blob/main/FetUS-VQA/vqa_brain_subplane_multi.json) |
-| GA Estimation | [FETAL PLANES DB](https://zenodo.org/records/3904280) | [HC18](https://hc18.grand-challenge.org/) | [VQA_Binary](https://github.com/hu2274898/FetUSAgents/blob/main/FetUS-VQA/vqa_GA_binary.json) & [VQA_Multi](https://github.com/hu2274898/FetUSAgents/blob/main/FetUS-VQA/vqa_GA_multi.json)|
-| HC Estimation | [HC18](https://hc18.grand-challenge.org/) | [African-Data](https://zenodo.org/records/7540448) | [VQA](https://github.com/hu2274898/FetUSAgents/blob/main/FetUS-VQA/vqa_hc_estimation.json) |
+| GA Estimation | [FETAL PLANES DB](https://zenodo.org/records/3904280) | [HC18](https://hc18.grand-challenge.org/) | [Binary](FetUS-VQA/vqa_GA_binary.json) · [Multi (week ranges)](FetUS-VQA/vqa_GA_multi.json) |
+| HC Estimation | [HC18](https://hc18.grand-challenge.org/) | [African-Data](https://zenodo.org/records/7540448) | [Millimeters](FetUS-VQA/vqa_hc_estimation_mm.json) · [Pixels](FetUS-VQA/vqa_hc_estimation.json) |
 | Plane Classification | [FETAL PLANES DB](https://zenodo.org/records/3904280) | [African-Data](https://zenodo.org/records/7540448) | [VQA_Binary](https://github.com/hu2274898/FetUSAgents/blob/main/FetUS-VQA/vqa_plane_binary.json) & [VQA_Multi](https://github.com/hu2274898/FetUSAgents/blob/main/FetUS-VQA/vqa_plane_multi.json)|
 | Stomach Segmentation | [Abdominal Structures](https://data.mendeley.com/datasets/4gcpm9dsc3/1) | [Stomach-Data](https://zenodo.org/records/14093338) | [VQA](https://github.com/hu2274898/FetUSAgents/blob/main/FetUS-VQA/vqa_stomach_estimation.json) |
+
+**GA Multi** uses three gestational-age ranges in weeks across 511 images. A covers
+`[20, 27)` (365), B covers `[27, 33)` (102), and C covers `[33, 39)` (44).
+Use the answer key in this file. The `ga_trimester_multi` parser applies to
+the [previous trimester version](https://github.com/hu2274898/FetUSAgents/blob/e7b749b1c3729c3a7abbeba6aa141ea6261147c8/FetUS-VQA/vqa_GA_multi.json).
+
+**AC and HC** include the original pixel questions used for VQA evaluation
+and converted millimeter editions for the same 187 AC and 75 HC images.
+The millimeter files preserve the option order and answer letters. Each
+integer pixel option is multiplied by `scale_mm_per_pixel` and rounded to
+one decimal place. The continuous reference `ground_truth_mm` uses the
+unrounded pixel measurement, so its rounded value can differ from the keyed option.
+
+AC uses the reference circumference in mm divided by the manual mask perimeter
+in pixels for each image. HC uses a fixed reference scale of 0.141525358863 mm
+per pixel across all images. These scales are for conversion and do not
+establish independent scanner calibration. The millimeter files are provided
+as data conversions only. The existing AC and HC VQA tools operate in pixels.
 
 See the [Plane Multi formatting history](FetUS-VQA/plane_multi_history.md) for the corrected question fields, affected image IDs and file checksums.
 

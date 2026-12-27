@@ -1,0 +1,2807 @@
+[
+    {
+        "image_id": "0001.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from this ultrasound image.",
+        "options": [
+            "(A) 181.3",
+            "(B) 220.5",
+            "(C) 97.7",
+            "(D) 139.7"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.35277538360726707,
+        "ground_truth_mm": 139.7,
+        "ground_truth_pixel": 396.00268752176686
+    },
+    {
+        "image_id": "0002.png",
+        "question": "Determine the fetal abdominal circumference in millimeters as depicted in this ultrasound image.",
+        "options": [
+            "(A) 200.0",
+            "(B) 332.1",
+            "(C) 147.2",
+            "(D) 261.2"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.44343048046239747,
+        "ground_truth_mm": 200.1,
+        "ground_truth_pixel": 451.2545005732152
+    },
+    {
+        "image_id": "0003.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from this ultrasound image.",
+        "options": [
+            "(A) 88.9",
+            "(B) 177.1",
+            "(C) 214.0",
+            "(D) 131.2"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3022937293199524,
+        "ground_truth_mm": 131.1,
+        "ground_truth_pixel": 433.68415314113815
+    },
+    {
+        "image_id": "0004.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 67.6",
+            "(B) 89.2",
+            "(C) 186.4",
+            "(D) 144.4"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3654850017698912,
+        "ground_truth_mm": 144.2,
+        "ground_truth_pixel": 394.544233830936
+    },
+    {
+        "image_id": "0006.png",
+        "question": "From the ultrasound image, can you determine the estimated abdominal circumference of the fetus in millimeters?",
+        "options": [
+            "(A) 160.2",
+            "(B) 190.7",
+            "(C) 123.1",
+            "(D) 78.9"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.22922891580780522,
+        "ground_truth_mm": 123.1,
+        "ground_truth_pixel": 537.0177648234048
+    },
+    {
+        "image_id": "0007.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in this ultrasound image, expressed in millimeters.",
+        "options": [
+            "(A) 79.3",
+            "(B) 126.7",
+            "(C) 158.7",
+            "(D) 55.5"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.27077785521001035,
+        "ground_truth_mm": 126.7,
+        "ground_truth_pixel": 467.91123262917415
+    },
+    {
+        "image_id": "0008.png",
+        "question": "Please provide an estimate for the fetal abdominal circumference in millimeters based on the ultrasound image presented.",
+        "options": [
+            "(A) 111.6",
+            "(B) 152.8",
+            "(C) 83.4",
+            "(D) 187.2"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3403923101842448,
+        "ground_truth_mm": 111.5,
+        "ground_truth_pixel": 327.56321651228893
+    },
+    {
+        "image_id": "0009.png",
+        "question": "How many millimeters would you estimate the abdominal circumference of the fetus is in this ultrasound image?",
+        "options": [
+            "(A) 83.8",
+            "(B) 199.5",
+            "(C) 124.8",
+            "(D) 158.1"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3792368243380667,
+        "ground_truth_mm": 124.8,
+        "ground_truth_pixel": 329.08196670465827
+    },
+    {
+        "image_id": "0010.png",
+        "question": "What would you estimate the abdominal circumference of the fetus to be in millimeters from this ultrasound image?",
+        "options": [
+            "(A) 96.1",
+            "(B) 130.0",
+            "(C) 208.2",
+            "(D) 168.1"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3812482876261635,
+        "ground_truth_mm": 130.1,
+        "ground_truth_pixel": 341.24743434276286
+    },
+    {
+        "image_id": "0012.png",
+        "question": "How many millimeters would you estimate the abdominal circumference of the fetus to be in this ultrasound image?",
+        "options": [
+            "(A) 174.5",
+            "(B) 129.8",
+            "(C) 212.0",
+            "(D) 83.9"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.24309192701514637,
+        "ground_truth_mm": 129.8,
+        "ground_truth_pixel": 533.9543834045651
+    },
+    {
+        "image_id": "0013.png",
+        "question": "From the provided ultrasound image, what would you estimate the fetal abdominal circumference to be in millimeters?",
+        "options": [
+            "(A) 82.5",
+            "(B) 184.7",
+            "(C) 257.3",
+            "(D) 128.2"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4482559450716111,
+        "ground_truth_mm": 184.7,
+        "ground_truth_pixel": 412.0413840144234
+    },
+    {
+        "image_id": "0014.png",
+        "question": "Could you provide an estimate of the fetal abdominal circumference in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 135.6",
+            "(B) 245.7",
+            "(C) 184.4",
+            "(D) 80.3"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5948354659982487,
+        "ground_truth_mm": 184.3,
+        "ground_truth_pixel": 309.83357673656707
+    },
+    {
+        "image_id": "0015.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the displayed ultrasound image.",
+        "options": [
+            "(A) 163.9",
+            "(B) 72.5",
+            "(C) 183.2",
+            "(D) 117.5"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4289896712338162,
+        "ground_truth_mm": 117.4,
+        "ground_truth_pixel": 273.66626255207063
+    },
+    {
+        "image_id": "0016.png",
+        "question": "From the ultrasound image, what would you estimate the fetal abdominal circumference to be in millimeters?",
+        "options": [
+            "(A) 190.9",
+            "(B) 99.6",
+            "(C) 142.9",
+            "(D) 221.4"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.2983300678735235,
+        "ground_truth_mm": 142.8,
+        "ground_truth_pixel": 478.6644571828401
+    },
+    {
+        "image_id": "0017.png",
+        "question": "From the ultrasound image, can you provide an estimation of the fetal abdominal circumference in millimeters?",
+        "options": [
+            "(A) 166.9",
+            "(B) 78.2",
+            "(C) 125.7",
+            "(D) 213.2"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3461838003452739,
+        "ground_truth_mm": 125.7,
+        "ground_truth_pixel": 363.1019125523216
+    },
+    {
+        "image_id": "0018.png",
+        "question": "What would be your estimation of the fetal abdominal circumference in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 124.0",
+            "(B) 200.8",
+            "(C) 172.1",
+            "(D) 83.2"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4862798866369859,
+        "ground_truth_mm": 124.2,
+        "ground_truth_pixel": 255.4084662208472
+    },
+    {
+        "image_id": "0019.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters based on this ultrasound image.",
+        "options": [
+            "(A) 81.6",
+            "(B) 161.7",
+            "(C) 127.7",
+            "(D) 212.7"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.485537665867548,
+        "ground_truth_mm": 127.6,
+        "ground_truth_pixel": 262.80144460472934
+    },
+    {
+        "image_id": "0020.png",
+        "question": "Using the ultrasound image provided, can you estimate the abdominal circumference of the fetus in millimeters?",
+        "options": [
+            "(A) 204.0",
+            "(B) 89.2",
+            "(C) 122.0",
+            "(D) 163.4"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.2982189930499114,
+        "ground_truth_mm": 122.1,
+        "ground_truth_pixel": 409.4306628537397
+    },
+    {
+        "image_id": "0021.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the displayed ultrasound image.",
+        "options": [
+            "(A) 124.2",
+            "(B) 163.4",
+            "(C) 78.7",
+            "(D) 187.8"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3135403221689815,
+        "ground_truth_mm": 124.3,
+        "ground_truth_pixel": 396.440238180941
+    },
+    {
+        "image_id": "0022.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 83.4",
+            "(B) 118.4",
+            "(C) 180.0",
+            "(D) 150.0"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3895984967167898,
+        "ground_truth_mm": 118.3,
+        "ground_truth_pixel": 303.64593548726043
+    },
+    {
+        "image_id": "0023.png",
+        "question": "Can you determine the estimated abdominal circumference of the fetus in millimeters from this ultrasound image?",
+        "options": [
+            "(A) 39.5",
+            "(B) 109.0",
+            "(C) 60.7",
+            "(D) 83.2"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.35263399299618964,
+        "ground_truth_mm": 83.2,
+        "ground_truth_pixel": 235.93868331604384
+    },
+    {
+        "image_id": "0025.png",
+        "question": "Can you provide an estimation of the fetal abdominal circumference in millimeters from the ultrasound image displayed?",
+        "options": [
+            "(A) 170.5",
+            "(B) 99.7",
+            "(C) 135.0",
+            "(D) 56.4"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3116820750395561,
+        "ground_truth_mm": 135.0,
+        "ground_truth_pixel": 433.1336666789931
+    },
+    {
+        "image_id": "0026.png",
+        "question": "Determine the approximate measurement in millimeters for the fetal abdominal circumference in the ultrasound image provided.",
+        "options": [
+            "(A) 92.6",
+            "(B) 144.4",
+            "(C) 196.3",
+            "(D) 58.3"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4628874987145134,
+        "ground_truth_mm": 144.4,
+        "ground_truth_pixel": 311.95484950665934
+    },
+    {
+        "image_id": "0027.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 142.8",
+            "(B) 180.4",
+            "(C) 67.2",
+            "(D) 102.3"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.49419890690062557,
+        "ground_truth_mm": 142.7,
+        "ground_truth_pixel": 288.75013280572546
+    },
+    {
+        "image_id": "0028.png",
+        "question": "From the ultrasound image, can you estimate the fetal abdominal circumference in millimeters?",
+        "options": [
+            "(A) 75.4",
+            "(B) 181.2",
+            "(C) 117.6",
+            "(D) 244.3"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4098488001162119,
+        "ground_truth_mm": 181.0,
+        "ground_truth_pixel": 441.62627766307423
+    },
+    {
+        "image_id": "0029.png",
+        "question": "How many millimeters would you estimate the abdominal circumference of the fetus to be from this ultrasound image?",
+        "options": [
+            "(A) 228.9",
+            "(B) 164.9",
+            "(C) 120.6",
+            "(D) 260.9"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.533505380675025,
+        "ground_truth_mm": 164.9,
+        "ground_truth_pixel": 309.08779175077484
+    },
+    {
+        "image_id": "0030.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters as depicted in this ultrasound image.",
+        "options": [
+            "(A) 158.1",
+            "(B) 240.9",
+            "(C) 220.5",
+            "(D) 104.9"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5377490786637404,
+        "ground_truth_mm": 158.1,
+        "ground_truth_pixel": 294.0032931211425
+    },
+    {
+        "image_id": "0031.png",
+        "question": "What would you estimate the abdominal circumference of the fetus to be in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 171.5",
+            "(B) 82.2",
+            "(C) 130.9",
+            "(D) 64.2"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.35280240144355507,
+        "ground_truth_mm": 130.9,
+        "ground_truth_pixel": 371.0292205052996
+    },
+    {
+        "image_id": "0032.png",
+        "question": "How many millimeters would you estimate represent the abdominal circumference of the fetus in this ultrasound image?",
+        "options": [
+            "(A) 85.7",
+            "(B) 162.5",
+            "(C) 120.3",
+            "(D) 199.2"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4265903660293227,
+        "ground_truth_mm": 120.5,
+        "ground_truth_pixel": 282.47238942971615
+    },
+    {
+        "image_id": "0033.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters as depicted in this ultrasound image.",
+        "options": [
+            "(A) 204.0",
+            "(B) 277.8",
+            "(C) 331.4",
+            "(D) 139.9"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.40312617358456,
+        "ground_truth_mm": 204.1,
+        "ground_truth_pixel": 506.2930997140722
+    },
+    {
+        "image_id": "0034.png",
+        "question": "From the ultrasound image, can you determine the estimated abdominal circumference of the fetus in millimeters?",
+        "options": [
+            "(A) 90.1",
+            "(B) 134.1",
+            "(C) 55.7",
+            "(D) 175.9"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.43534258817212457,
+        "ground_truth_mm": 134.3,
+        "ground_truth_pixel": 308.4926759954412
+    },
+    {
+        "image_id": "0035.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from this ultrasound image.",
+        "options": [
+            "(A) 197.4",
+            "(B) 121.8",
+            "(C) 80.8",
+            "(D) 164.7"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6409692224691061,
+        "ground_truth_mm": 121.7,
+        "ground_truth_pixel": 189.86871090501663
+    },
+    {
+        "image_id": "0036.png",
+        "question": "What would you estimate the abdominal circumference of the fetus to be in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 181.1",
+            "(B) 56.1",
+            "(C) 92.5",
+            "(D) 133.7"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.25612658920625453,
+        "ground_truth_mm": 133.6,
+        "ground_truth_pixel": 521.6170660532792
+    },
+    {
+        "image_id": "0037.png",
+        "question": "What would you estimate the fetal abdominal circumference to be in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 144.6",
+            "(B) 201.5",
+            "(C) 91.2",
+            "(D) 64.0"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.32345370584109145,
+        "ground_truth_mm": 144.6,
+        "ground_truth_pixel": 447.0500643175197
+    },
+    {
+        "image_id": "0038.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters based on the ultrasound image displayed.",
+        "options": [
+            "(A) 197.2",
+            "(B) 142.4",
+            "(C) 64.7",
+            "(D) 96.8"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3967381401524316,
+        "ground_truth_mm": 142.3,
+        "ground_truth_pixel": 358.6748678746304
+    },
+    {
+        "image_id": "0041.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 238.3",
+            "(B) 138.0",
+            "(C) 188.7",
+            "(D) 79.4"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3728999636054173,
+        "ground_truth_mm": 188.8,
+        "ground_truth_pixel": 506.30200704384623
+    },
+    {
+        "image_id": "0042.png",
+        "question": "Can you determine the estimated abdominal circumference of the fetus in millimeters from this ultrasound image?",
+        "options": [
+            "(A) 148.5",
+            "(B) 201.6",
+            "(C) 267.8",
+            "(D) 329.4"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6483396564539432,
+        "ground_truth_mm": 201.9,
+        "ground_truth_pixel": 311.41084459383615
+    },
+    {
+        "image_id": "0043.png",
+        "question": "What is your estimation of the fetal abdominal circumference in millimeters from this ultrasound image?",
+        "options": [
+            "(A) 271.8",
+            "(B) 198.8",
+            "(C) 315.8",
+            "(D) 122.3"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5935276230044751,
+        "ground_truth_mm": 198.7,
+        "ground_truth_pixel": 334.77801588099265
+    },
+    {
+        "image_id": "0044.png",
+        "question": "How many millimeters do you estimate the abdominal circumference of the fetus to be in this ultrasound image?",
+        "options": [
+            "(A) 181.8",
+            "(B) 290.0",
+            "(C) 488.1",
+            "(D) 367.2"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6079070798351426,
+        "ground_truth_mm": 289.9,
+        "ground_truth_pixel": 476.8820920437669
+    },
+    {
+        "image_id": "0045.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the provided ultrasound image.",
+        "options": [
+            "(A) 295.3",
+            "(B) 118.6",
+            "(C) 212.9",
+            "(D) 369.1"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6591520567077344,
+        "ground_truth_mm": 295.1,
+        "ground_truth_pixel": 447.6963956904504
+    },
+    {
+        "image_id": "0046.png",
+        "question": "From the provided ultrasound image, what would you estimate the fetal abdominal circumference to be in millimeters?",
+        "options": [
+            "(A) 179.8",
+            "(B) 210.5",
+            "(C) 131.3",
+            "(D) 79.2"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.2977379806675456,
+        "ground_truth_mm": 131.4,
+        "ground_truth_pixel": 441.3276388366499
+    },
+    {
+        "image_id": "0047.png",
+        "question": "From the provided ultrasound image, can you estimate the fetal abdominal circumference in millimeters?",
+        "options": [
+            "(A) 65.2",
+            "(B) 176.1",
+            "(C) 90.1",
+            "(D) 136.1"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.30042817430586327,
+        "ground_truth_mm": 136.0,
+        "ground_truth_pixel": 452.6872365224295
+    },
+    {
+        "image_id": "0048.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters as depicted in this ultrasound image.",
+        "options": [
+            "(A) 176.1",
+            "(B) 136.0",
+            "(C) 204.9",
+            "(D) 90.3"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3009466738062924,
+        "ground_truth_mm": 136.0,
+        "ground_truth_pixel": 451.9073039748493
+    },
+    {
+        "image_id": "0049.png",
+        "question": "From the given ultrasound image, can you estimate the fetal abdominal circumference in millimeters?",
+        "options": [
+            "(A) 160.4",
+            "(B) 115.6",
+            "(C) 268.7",
+            "(D) 211.1"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4875712388502267,
+        "ground_truth_mm": 160.4,
+        "ground_truth_pixel": 328.9775672130489
+    },
+    {
+        "image_id": "0050.png",
+        "question": "From the ultrasound image, can you estimate the abdominal circumference of the fetus in millimeters?",
+        "options": [
+            "(A) 139.3",
+            "(B) 67.6",
+            "(C) 175.7",
+            "(D) 109.2"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3715457190993137,
+        "ground_truth_mm": 109.3,
+        "ground_truth_pixel": 294.17644823081446
+    },
+    {
+        "image_id": "0051.png",
+        "question": "From the provided ultrasound image, can you estimate the abdominal circumference of the fetus in millimeters?",
+        "options": [
+            "(A) 46.2",
+            "(B) 112.6",
+            "(C) 142.2",
+            "(D) 77.9"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3608206401522115,
+        "ground_truth_mm": 112.7,
+        "ground_truth_pixel": 312.34355094669115
+    },
+    {
+        "image_id": "0052.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 88.2",
+            "(B) 126.3",
+            "(C) 171.4",
+            "(D) 210.8"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.25062126419662106,
+        "ground_truth_mm": 126.4,
+        "ground_truth_pixel": 504.34666988526095
+    },
+    {
+        "image_id": "0053.png",
+        "question": "What would you estimate the abdominal circumference of the fetus to be in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 161.3",
+            "(B) 122.1",
+            "(C) 86.3",
+            "(D) 52.2"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.42113952846565084,
+        "ground_truth_mm": 122.1,
+        "ground_truth_pixel": 289.92766469785033
+    },
+    {
+        "image_id": "0054.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 325.1",
+            "(B) 142.9",
+            "(C) 265.4",
+            "(D) 210.2"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6350457980277857,
+        "ground_truth_mm": 209.9,
+        "ground_truth_pixel": 330.5273425190289
+    },
+    {
+        "image_id": "0055.png",
+        "question": "Can you provide an estimate of the fetal abdominal circumference in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 208.2",
+            "(B) 160.4",
+            "(C) 81.1",
+            "(D) 127.5"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4505614005344243,
+        "ground_truth_mm": 127.6,
+        "ground_truth_pixel": 283.2022446855186
+    },
+    {
+        "image_id": "0056.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in this ultrasound image, expressed in millimeters.",
+        "options": [
+            "(A) 154.4",
+            "(B) 335.2",
+            "(C) 247.1",
+            "(D) 109.2"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.753238369703828,
+        "ground_truth_mm": 246.7,
+        "ground_truth_pixel": 327.5191624890299
+    },
+    {
+        "image_id": "0057.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters as shown in this ultrasound image.",
+        "options": [
+            "(A) 216.7",
+            "(B) 289.5",
+            "(C) 140.2",
+            "(D) 347.1"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7577797909387037,
+        "ground_truth_mm": 216.8,
+        "ground_truth_pixel": 286.0989466761021
+    },
+    {
+        "image_id": "0058.png",
+        "question": "From the ultrasound image, what is your estimation of the fetal abdominal circumference in millimeters?",
+        "options": [
+            "(A) 199.1",
+            "(B) 136.2",
+            "(C) 90.6",
+            "(D) 261.6"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5119224685362562,
+        "ground_truth_mm": 199.3,
+        "ground_truth_pixel": 389.31676620848464
+    },
+    {
+        "image_id": "0059.png",
+        "question": "How many millimeters would you estimate for the abdominal circumference of the fetus as seen in this ultrasound image?",
+        "options": [
+            "(A) 55.5",
+            "(B) 95.8",
+            "(C) 180.3",
+            "(D) 129.8"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4474751206136605,
+        "ground_truth_mm": 129.8,
+        "ground_truth_pixel": 290.07199287860806
+    },
+    {
+        "image_id": "0060.png",
+        "question": "What would you estimate the measurement in millimeters of the fetal abdominal circumference to be in this ultrasound image?",
+        "options": [
+            "(A) 123.0",
+            "(B) 95.8",
+            "(C) 59.3",
+            "(D) 156.3"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.2645356805392416,
+        "ground_truth_mm": 95.7,
+        "ground_truth_pixel": 361.7659432743468
+    },
+    {
+        "image_id": "0061.png",
+        "question": "Approximate the fetal abdominal circumference in millimeters based on the ultrasound image provided.",
+        "options": [
+            "(A) 85.1",
+            "(B) 211.8",
+            "(C) 127.6",
+            "(D) 175.3"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4295996714098053,
+        "ground_truth_mm": 127.7,
+        "ground_truth_pixel": 297.253486207125
+    },
+    {
+        "image_id": "0062.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the provided ultrasound image.",
+        "options": [
+            "(A) 216.7",
+            "(B) 163.7",
+            "(C) 89.8",
+            "(D) 131.0"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4043074910211478,
+        "ground_truth_mm": 131.0,
+        "ground_truth_pixel": 324.01081580046184
+    },
+    {
+        "image_id": "0064.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 132.0",
+            "(B) 87.3",
+            "(C) 181.2",
+            "(D) 212.7"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4430653155949131,
+        "ground_truth_mm": 132.1,
+        "ground_truth_pixel": 298.15017188295724
+    },
+    {
+        "image_id": "0065.png",
+        "question": "Determine the approximate measurement of the fetal abdominal circumference in millimeters from this ultrasound image.",
+        "options": [
+            "(A) 90.1",
+            "(B) 171.6",
+            "(C) 134.2",
+            "(D) 60.9"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.47922263737528575,
+        "ground_truth_mm": 134.3,
+        "ground_truth_pixel": 280.2455258281713
+    },
+    {
+        "image_id": "0066.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters as depicted in the ultrasound image.",
+        "options": [
+            "(A) 253.0",
+            "(B) 330.4",
+            "(C) 380.2",
+            "(D) 188.7"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7228741907715419,
+        "ground_truth_mm": 253.0,
+        "ground_truth_pixel": 349.9917457697123
+    },
+    {
+        "image_id": "0067.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 95.9",
+            "(B) 217.1",
+            "(C) 184.4",
+            "(D) 143.4"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4359458943150106,
+        "ground_truth_mm": 143.3,
+        "ground_truth_pixel": 328.7105163019444
+    },
+    {
+        "image_id": "0068.png",
+        "question": "Please provide an estimate of the fetal abdominal circumference in millimeters based on the ultrasound image presented.",
+        "options": [
+            "(A) 219.9",
+            "(B) 139.1",
+            "(C) 86.1",
+            "(D) 184.8"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.40799640823139116,
+        "ground_truth_mm": 139.0,
+        "ground_truth_pixel": 340.68927371823213
+    },
+    {
+        "image_id": "0069.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from this ultrasound image.",
+        "options": [
+            "(A) 129.4",
+            "(B) 217.1",
+            "(C) 171.1",
+            "(D) 92.1"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3968983353536624,
+        "ground_truth_mm": 129.2,
+        "ground_truth_pixel": 325.52416700078703
+    },
+    {
+        "image_id": "0070.png",
+        "question": "What would you estimate the abdominal circumference of the fetus to be in millimeters from this ultrasound image?",
+        "options": [
+            "(A) 161.3",
+            "(B) 85.1",
+            "(C) 58.1",
+            "(D) 125.9"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3545089365026786,
+        "ground_truth_mm": 125.9,
+        "ground_truth_pixel": 355.1391432950484
+    },
+    {
+        "image_id": "0071.png",
+        "question": "From the ultrasound image, what would you estimate the abdominal circumference of the fetus to be in millimeters?",
+        "options": [
+            "(A) 129.0",
+            "(B) 197.2",
+            "(C) 177.2",
+            "(D) 87.1"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5243982975554907,
+        "ground_truth_mm": 129.2,
+        "ground_truth_pixel": 246.37761144967928
+    },
+    {
+        "image_id": "0073.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 171.7",
+            "(B) 128.1",
+            "(C) 79.3",
+            "(D) 193.2"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5251244871215554,
+        "ground_truth_mm": 128.3,
+        "ground_truth_pixel": 244.32301891551523
+    },
+    {
+        "image_id": "0074.png",
+        "question": "Determine the estimated measurement in millimeters of the fetal abdominal circumference from the ultrasound image provided.",
+        "options": [
+            "(A) 199.0",
+            "(B) 183.2",
+            "(C) 132.5",
+            "(D) 94.8"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3038632428339436,
+        "ground_truth_mm": 132.6,
+        "ground_truth_pixel": 436.3805202739305
+    },
+    {
+        "image_id": "0076.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters as shown in the ultrasound image.",
+        "options": [
+            "(A) 305.0",
+            "(B) 223.0",
+            "(C) 107.6",
+            "(D) 158.1"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6560058116727618,
+        "ground_truth_mm": 223.3,
+        "ground_truth_pixel": 340.39332583137184
+    },
+    {
+        "image_id": "0077.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 388.6",
+            "(B) 245.3",
+            "(C) 166.6",
+            "(D) 341.8"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7090648422982169,
+        "ground_truth_mm": 245.4,
+        "ground_truth_pixel": 346.08964563044884
+    },
+    {
+        "image_id": "0078.png",
+        "question": "From the ultrasound image, can you provide an estimate of the fetal abdominal circumference in millimeters?",
+        "options": [
+            "(A) 373.5",
+            "(B) 216.6",
+            "(C) 292.8",
+            "(D) 450.8"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5483903102090644,
+        "ground_truth_mm": 292.7,
+        "ground_truth_pixel": 533.7439311945777
+    },
+    {
+        "image_id": "0079.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in this ultrasound image, expressed in millimeters.",
+        "options": [
+            "(A) 291.5",
+            "(B) 203.5",
+            "(C) 448.0",
+            "(D) 380.1"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6111415672661379,
+        "ground_truth_mm": 291.6,
+        "ground_truth_pixel": 477.1398569801668
+    },
+    {
+        "image_id": "0080.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 253.8",
+            "(B) 105.6",
+            "(C) 338.0",
+            "(D) 157.4"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6475747622256188,
+        "ground_truth_mm": 253.8,
+        "ground_truth_pixel": 391.92385930502735
+    },
+    {
+        "image_id": "0081.png",
+        "question": "Can you provide an estimate of the fetal abdominal circumference in millimeters as seen in this ultrasound image?",
+        "options": [
+            "(A) 335.5",
+            "(B) 179.3",
+            "(C) 422.5",
+            "(D) 255.7"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6591485823054357,
+        "ground_truth_mm": 255.7,
+        "ground_truth_pixel": 387.9246756560783
+    },
+    {
+        "image_id": "0082.png",
+        "question": "From the provided ultrasound image, how many millimeters would you estimate for the fetal abdominal circumference?",
+        "options": [
+            "(A) 381.2",
+            "(B) 127.6",
+            "(C) 294.3",
+            "(D) 214.0"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.550097424665723,
+        "ground_truth_mm": 294.3,
+        "ground_truth_pixel": 534.9961421448882
+    },
+    {
+        "image_id": "0083.png",
+        "question": "Assess the ultrasound image and provide an estimate of the fetal abdominal circumference in millimeters.",
+        "options": [
+            "(A) 295.9",
+            "(B) 133.5",
+            "(C) 195.6",
+            "(D) 382.3"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5541287125628144,
+        "ground_truth_mm": 295.7,
+        "ground_truth_pixel": 533.6305325750113
+    },
+    {
+        "image_id": "0084.png",
+        "question": "Assess the abdominal circumference of the fetus in this ultrasound image and provide an estimate in millimeters.",
+        "options": [
+            "(A) 200.1",
+            "(B) 132.2",
+            "(C) 396.6",
+            "(D) 296.8"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6120240355527802,
+        "ground_truth_mm": 297.0,
+        "ground_truth_pixel": 485.2750590616095
+    },
+    {
+        "image_id": "0085.png",
+        "question": "Can you estimate the fetal abdominal circumference in millimeters as seen in this ultrasound image?",
+        "options": [
+            "(A) 360.7",
+            "(B) 306.6",
+            "(C) 166.5",
+            "(D) 239.6"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.614412012052642,
+        "ground_truth_mm": 239.9,
+        "ground_truth_pixel": 390.4546058572919
+    },
+    {
+        "image_id": "0086.png",
+        "question": "Determine the approximate measurement in millimeters of the fetal abdominal circumference in this ultrasound image.",
+        "options": [
+            "(A) 164.0",
+            "(B) 248.1",
+            "(C) 372.7",
+            "(D) 326.2"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5962776783221152,
+        "ground_truth_mm": 248.2,
+        "ground_truth_pixel": 416.2490212587161
+    },
+    {
+        "image_id": "0087.png",
+        "question": "Determine the approximate abdominal circumference of the fetus in this ultrasound image, measured in millimeters.",
+        "options": [
+            "(A) 174.0",
+            "(B) 347.4",
+            "(C) 111.2",
+            "(D) 250.5"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5979659034745033,
+        "ground_truth_mm": 250.4,
+        "ground_truth_pixel": 418.7529732799837
+    },
+    {
+        "image_id": "0088.png",
+        "question": "From the provided ultrasound image, how many millimeters do you estimate the fetal abdominal circumference to be?",
+        "options": [
+            "(A) 432.9",
+            "(B) 259.2",
+            "(C) 332.1",
+            "(D) 157.9"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5247014353159158,
+        "ground_truth_mm": 259.0,
+        "ground_truth_pixel": 493.6140489954244
+    },
+    {
+        "image_id": "0089.png",
+        "question": "From the ultrasound image, can you determine the estimated abdominal circumference of the fetus in millimeters?",
+        "options": [
+            "(A) 254.1",
+            "(B) 382.4",
+            "(C) 176.3",
+            "(D) 347.1"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6078953923461695,
+        "ground_truth_mm": 254.4,
+        "ground_truth_pixel": 418.4930552247556
+    },
+    {
+        "image_id": "0090.png",
+        "question": "Determine the approximate abdominal circumference of the fetus in this ultrasound image, expressed in millimeters.",
+        "options": [
+            "(A) 85.7",
+            "(B) 55.7",
+            "(C) 168.6",
+            "(D) 128.2"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3483783575680484,
+        "ground_truth_mm": 128.3,
+        "ground_truth_pixel": 368.27775667706135
+    },
+    {
+        "image_id": "0091.png",
+        "question": "Determine the approximate measurement in millimeters of the fetal abdominal circumference as depicted in this ultrasound image.",
+        "options": [
+            "(A) 132.4",
+            "(B) 167.2",
+            "(C) 210.1",
+            "(D) 84.5"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6215551841373085,
+        "ground_truth_mm": 132.1,
+        "ground_truth_pixel": 212.53141051884083
+    },
+    {
+        "image_id": "0092.png",
+        "question": "Assess the fetal abdominal circumference in millimeters based on the ultrasound image provided.",
+        "options": [
+            "(A) 86.2",
+            "(B) 249.5",
+            "(C) 181.4",
+            "(D) 128.1"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.47611608793104165,
+        "ground_truth_mm": 181.3,
+        "ground_truth_pixel": 380.78948516072535
+    },
+    {
+        "image_id": "0093.png",
+        "question": "Using the ultrasound image provided, can you estimate the abdominal circumference of the fetus in millimeters?",
+        "options": [
+            "(A) 77.8",
+            "(B) 254.0",
+            "(C) 184.4",
+            "(D) 124.8"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.48015871484432254,
+        "ground_truth_mm": 184.2,
+        "ground_truth_pixel": 383.62315273132447
+    },
+    {
+        "image_id": "0094.png",
+        "question": "From the ultrasound image, how many millimeters would you estimate for the fetal abdominal circumference?",
+        "options": [
+            "(A) 333.2",
+            "(B) 300.1",
+            "(C) 221.0",
+            "(D) 162.4"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7060150731960723,
+        "ground_truth_mm": 221.1,
+        "ground_truth_pixel": 313.16611839333467
+    },
+    {
+        "image_id": "0095.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in this ultrasound image in millimeters.",
+        "options": [
+            "(A) 129.5",
+            "(B) 290.0",
+            "(C) 104.0",
+            "(D) 212.0"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.49998310519432027,
+        "ground_truth_mm": 212.1,
+        "ground_truth_pixel": 424.2143340374803
+    },
+    {
+        "image_id": "0096.png",
+        "question": "What would you estimate the fetal abdominal circumference to be in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 223.7",
+            "(B) 98.4",
+            "(C) 283.0",
+            "(D) 147.6"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6738914224317625,
+        "ground_truth_mm": 223.5,
+        "ground_truth_pixel": 331.6558017514036
+    },
+    {
+        "image_id": "0097.png",
+        "question": "Determine the approximate measurement in millimeters of the fetal abdominal circumference from the ultrasound image provided.",
+        "options": [
+            "(A) 169.7",
+            "(B) 234.7",
+            "(C) 301.5",
+            "(D) 112.5"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6017770458761323,
+        "ground_truth_mm": 234.9,
+        "ground_truth_pixel": 390.3439016322184
+    },
+    {
+        "image_id": "0098.png",
+        "question": "Determine the estimated measurement in millimeters of the fetal abdominal circumference from this ultrasound image.",
+        "options": [
+            "(A) 376.0",
+            "(B) 243.4",
+            "(C) 325.8",
+            "(D) 147.7"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6055078469134358,
+        "ground_truth_mm": 243.4,
+        "ground_truth_pixel": 401.9766238220143
+    },
+    {
+        "image_id": "0099.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the provided ultrasound image.",
+        "options": [
+            "(A) 135.7",
+            "(B) 389.4",
+            "(C) 168.4",
+            "(D) 278.6"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6056062986048819,
+        "ground_truth_mm": 278.4,
+        "ground_truth_pixel": 459.70459792334094
+    },
+    {
+        "image_id": "0100.png",
+        "question": "From the ultrasound image, can you approximate the fetal abdominal circumference in millimeters?",
+        "options": [
+            "(A) 279.5",
+            "(B) 185.7",
+            "(C) 360.5",
+            "(D) 131.5"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6089947738789198,
+        "ground_truth_mm": 279.3,
+        "ground_truth_pixel": 458.6246253330417
+    },
+    {
+        "image_id": "0101.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters as depicted in this ultrasound image.",
+        "options": [
+            "(A) 279.7",
+            "(B) 117.6",
+            "(C) 189.3",
+            "(D) 360.5"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6028631054687527,
+        "ground_truth_mm": 280.0,
+        "ground_truth_pixel": 464.4503826159467
+    },
+    {
+        "image_id": "0102.png",
+        "question": "From the ultrasound provided, what would you estimate the fetal abdominal circumference to be in millimeters?",
+        "options": [
+            "(A) 72.3",
+            "(B) 177.8",
+            "(C) 241.9",
+            "(D) 112.5"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5436650227970836,
+        "ground_truth_mm": 177.7,
+        "ground_truth_pixel": 326.85567867831065
+    },
+    {
+        "image_id": "0103.png",
+        "question": "Assess the fetal abdominal circumference from this ultrasound image and provide your estimate in millimeters.",
+        "options": [
+            "(A) 116.6",
+            "(B) 71.3",
+            "(C) 230.4",
+            "(D) 177.6"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5446383078048258,
+        "ground_truth_mm": 177.4,
+        "ground_truth_pixel": 325.7207534942112
+    },
+    {
+        "image_id": "0104.png",
+        "question": "What would you estimate the fetal abdominal circumference to be in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 222.9",
+            "(B) 177.2",
+            "(C) 79.8",
+            "(D) 111.9"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5019739411470417,
+        "ground_truth_mm": 177.0,
+        "ground_truth_pixel": 352.60794533585545
+    },
+    {
+        "image_id": "0105.png",
+        "question": "From the ultrasound provided, what would you estimate the fetal abdominal circumference to be in millimeters?",
+        "options": [
+            "(A) 97.3",
+            "(B) 145.6",
+            "(C) 284.0",
+            "(D) 219.4"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6043184024720686,
+        "ground_truth_mm": 219.3,
+        "ground_truth_pixel": 362.88817137276567
+    },
+    {
+        "image_id": "0106.png",
+        "question": "What is your estimation of the fetal abdominal circumference in millimeters as observed in this ultrasound image?",
+        "options": [
+            "(A) 143.9",
+            "(B) 216.9",
+            "(C) 335.2",
+            "(D) 272.7"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4195283507742581,
+        "ground_truth_mm": 216.8,
+        "ground_truth_pixel": 516.7707965382698
+    },
+    {
+        "image_id": "0107.png",
+        "question": "Assess the ultrasound image and provide an estimate of the fetal abdominal circumference in millimeters.",
+        "options": [
+            "(A) 219.3",
+            "(B) 103.3",
+            "(C) 159.5",
+            "(D) 300.8"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5064171315858238,
+        "ground_truth_mm": 219.1,
+        "ground_truth_pixel": 432.64729080925366
+    },
+    {
+        "image_id": "0108.png",
+        "question": "Determine the estimated fetal abdominal circumference in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 119.4",
+            "(B) 207.9",
+            "(C) 412.3",
+            "(D) 297.8"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7023918463381305,
+        "ground_truth_mm": 297.6,
+        "ground_truth_pixel": 423.69512338663424
+    },
+    {
+        "image_id": "0109.png",
+        "question": "Determine the approximate measurement in millimeters of the fetal abdominal circumference from the ultrasound image provided.",
+        "options": [
+            "(A) 298.2",
+            "(B) 401.2",
+            "(C) 202.4",
+            "(D) 497.0"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.715165379389384,
+        "ground_truth_mm": 298.2,
+        "ground_truth_pixel": 416.9664927776655
+    },
+    {
+        "image_id": "0110.png",
+        "question": "Determine the estimated measurement in millimeters for the abdominal circumference of the fetus depicted in this ultrasound image.",
+        "options": [
+            "(A) 132.6",
+            "(B) 378.6",
+            "(C) 287.3",
+            "(D) 193.9"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7129415703355495,
+        "ground_truth_mm": 287.4,
+        "ground_truth_pixel": 403.1185891779795
+    },
+    {
+        "image_id": "0111.png",
+        "question": "What is your estimate for the fetal abdominal circumference in millimeters as seen in this ultrasound image?",
+        "options": [
+            "(A) 225.8",
+            "(B) 473.8",
+            "(C) 304.4",
+            "(D) 418.8"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7628912907381754,
+        "ground_truth_mm": 304.2,
+        "ground_truth_pixel": 398.7461958120605
+    },
+    {
+        "image_id": "0112.png",
+        "question": "Determine the estimated measurement in millimeters of the fetal abdominal circumference from this ultrasound image.",
+        "options": [
+            "(A) 231.7",
+            "(B) 426.9",
+            "(C) 141.3",
+            "(D) 312.1"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7174015201097167,
+        "ground_truth_mm": 311.9,
+        "ground_truth_pixel": 434.7635058708814
+    },
+    {
+        "image_id": "0113.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters as seen in this ultrasound image.",
+        "options": [
+            "(A) 311.2",
+            "(B) 198.0",
+            "(C) 135.5",
+            "(D) 415.8"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6579501926750415,
+        "ground_truth_mm": 311.1,
+        "ground_truth_pixel": 472.8321436234472
+    },
+    {
+        "image_id": "0114.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 134.2",
+            "(B) 320.7",
+            "(C) 210.2",
+            "(D) 407.6"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7175312201569861,
+        "ground_truth_mm": 320.7,
+        "ground_truth_pixel": 446.9491932766844
+    },
+    {
+        "image_id": "0115.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from this ultrasound image.",
+        "options": [
+            "(A) 201.4",
+            "(B) 125.3",
+            "(C) 290.7",
+            "(D) 367.4"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6667547236718521,
+        "ground_truth_mm": 290.7,
+        "ground_truth_pixel": 435.9924117209104
+    },
+    {
+        "image_id": "0116.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 193.8",
+            "(B) 280.5",
+            "(C) 387.0",
+            "(D) 475.0"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7100037916350321,
+        "ground_truth_mm": 280.6,
+        "ground_truth_pixel": 395.2091570579085
+    },
+    {
+        "image_id": "0117.png",
+        "question": "What would you estimate the fetal abdominal circumference to be in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 210.9",
+            "(B) 286.0",
+            "(C) 374.1",
+            "(D) 476.7"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7222969700477077,
+        "ground_truth_mm": 286.3,
+        "ground_truth_pixel": 396.3743610624449
+    },
+    {
+        "image_id": "0118.png",
+        "question": "Assess the fetal abdominal circumference in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 363.9",
+            "(B) 282.1",
+            "(C) 427.8",
+            "(D) 206.2"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6652773905658833,
+        "ground_truth_mm": 282.3,
+        "ground_truth_pixel": 424.3342762030081
+    },
+    {
+        "image_id": "0119.png",
+        "question": "From the ultrasound image, what do you estimate the fetal abdominal circumference to be in millimeters?",
+        "options": [
+            "(A) 143.5",
+            "(B) 291.5",
+            "(C) 383.9",
+            "(D) 187.3"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.655041076198072,
+        "ground_truth_mm": 291.4,
+        "ground_truth_pixel": 444.8575983834732
+    },
+    {
+        "image_id": "0120.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the displayed ultrasound image.",
+        "options": [
+            "(A) 509.1",
+            "(B) 310.1",
+            "(C) 201.2",
+            "(D) 388.1"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7160585623569751,
+        "ground_truth_mm": 310.1,
+        "ground_truth_pixel": 433.0651378279401
+    },
+    {
+        "image_id": "0121.png",
+        "question": "Determine the measurement in millimeters for the fetal abdominal circumference as depicted in this ultrasound image.",
+        "options": [
+            "(A) 187.3",
+            "(B) 298.0",
+            "(C) 388.4",
+            "(D) 456.6"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6550314495445417,
+        "ground_truth_mm": 298.0,
+        "ground_truth_pixel": 454.9399883123263
+    },
+    {
+        "image_id": "0122.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters based on the ultrasound image provided.",
+        "options": [
+            "(A) 291.0",
+            "(B) 92.2",
+            "(C) 161.8",
+            "(D) 218.1"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5520897412506123,
+        "ground_truth_mm": 217.8,
+        "ground_truth_pixel": 394.5010814847458
+    },
+    {
+        "image_id": "0123.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 335.5",
+            "(B) 216.9",
+            "(C) 135.8",
+            "(D) 301.3"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5518616455208197,
+        "ground_truth_mm": 216.8,
+        "ground_truth_pixel": 392.8520884893077
+    },
+    {
+        "image_id": "0124.png",
+        "question": "What would you estimate the abdominal circumference of the fetus to be in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 287.1",
+            "(B) 164.0",
+            "(C) 219.2",
+            "(D) 348.3"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6005866487493084,
+        "ground_truth_mm": 219.5,
+        "ground_truth_pixel": 365.4759899459932
+    },
+    {
+        "image_id": "0125.png",
+        "question": "What would you estimate the fetal abdominal circumference to be in millimeters based on the ultrasound image provided?",
+        "options": [
+            "(A) 131.4",
+            "(B) 197.5",
+            "(C) 300.8",
+            "(D) 382.7"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7180003131762279,
+        "ground_truth_mm": 301.1,
+        "ground_truth_pixel": 419.3591485608408
+    },
+    {
+        "image_id": "0126.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the displayed ultrasound image.",
+        "options": [
+            "(A) 381.2",
+            "(B) 122.0",
+            "(C) 293.9",
+            "(D) 191.6"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.656091810467523,
+        "ground_truth_mm": 294.1,
+        "ground_truth_pixel": 448.2604344511296
+    },
+    {
+        "image_id": "0127.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in this ultrasound image, expressed in millimeters.",
+        "options": [
+            "(A) 483.8",
+            "(B) 298.7",
+            "(C) 409.5",
+            "(D) 187.2"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7146847168715057,
+        "ground_truth_mm": 298.7,
+        "ground_truth_pixel": 417.9465335533455
+    },
+    {
+        "image_id": "0128.png",
+        "question": "From the ultrasound image, can you estimate the abdominal circumference of the fetus in millimeters?",
+        "options": [
+            "(A) 451.0",
+            "(B) 194.7",
+            "(C) 279.6",
+            "(D) 367.3"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5547723788339373,
+        "ground_truth_mm": 279.8,
+        "ground_truth_pixel": 504.35099272264586
+    },
+    {
+        "image_id": "0129.png",
+        "question": "What would you estimate the abdominal circumference of the fetus to be in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 368.8",
+            "(B) 126.0",
+            "(C) 286.2",
+            "(D) 209.2"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5503980286019241,
+        "ground_truth_mm": 286.4,
+        "ground_truth_pixel": 520.3507009781443
+    },
+    {
+        "image_id": "0130.png",
+        "question": "How many millimeters do you estimate the abdominal circumference of the fetus to be in this ultrasound image?",
+        "options": [
+            "(A) 204.0",
+            "(B) 273.0",
+            "(C) 371.1",
+            "(D) 451.3"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6579156554995537,
+        "ground_truth_mm": 273.3,
+        "ground_truth_pixel": 415.4027917035717
+    },
+    {
+        "image_id": "0131.png",
+        "question": "How many millimeters do you estimate the abdominal circumference of the fetus to be in this ultrasound image?",
+        "options": [
+            "(A) 204.9",
+            "(B) 142.3",
+            "(C) 293.8",
+            "(D) 403.8"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.65868487509421,
+        "ground_truth_mm": 294.0,
+        "ground_truth_pixel": 446.3439364050221
+    },
+    {
+        "image_id": "0132.png",
+        "question": "What would you estimate the abdominal circumference of the fetus to be in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 300.1",
+            "(B) 191.4",
+            "(C) 390.2",
+            "(D) 469.7"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6624535804403473,
+        "ground_truth_mm": 300.2,
+        "ground_truth_pixel": 453.1638274193499
+    },
+    {
+        "image_id": "0133.png",
+        "question": "From the ultrasound image provided, can you estimate the fetal abdominal circumference in millimeters?",
+        "options": [
+            "(A) 290.7",
+            "(B) 345.1",
+            "(C) 210.3",
+            "(D) 131.5"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5548401325327162,
+        "ground_truth_mm": 210.1,
+        "ground_truth_pixel": 378.6676335775178
+    },
+    {
+        "image_id": "0134.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from this ultrasound image.",
+        "options": [
+            "(A) 211.9",
+            "(B) 99.6",
+            "(C) 157.5",
+            "(D) 294.0"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6036224735917136,
+        "ground_truth_mm": 211.9,
+        "ground_truth_pixel": 351.0472344396637
+    },
+    {
+        "image_id": "0135.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 213.0",
+            "(B) 266.9",
+            "(C) 129.4",
+            "(D) 348.0"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5035672450447781,
+        "ground_truth_mm": 213.1,
+        "ground_truth_pixel": 423.1808206291312
+    },
+    {
+        "image_id": "0136.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 74.7",
+            "(B) 97.1",
+            "(C) 34.2",
+            "(D) 46.1"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3290752296382996,
+        "ground_truth_mm": 74.8,
+        "ground_truth_pixel": 227.30364750399423
+    },
+    {
+        "image_id": "0137.png",
+        "question": "From the ultrasound image, can you estimate the abdominal circumference of the fetus in millimeters?",
+        "options": [
+            "(A) 130.0",
+            "(B) 191.1",
+            "(C) 356.1",
+            "(D) 271.1"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4275445198993919,
+        "ground_truth_mm": 271.2,
+        "ground_truth_pixel": 634.3199067639031
+    },
+    {
+        "image_id": "0138.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the provided ultrasound image.",
+        "options": [
+            "(A) 260.0",
+            "(B) 177.3",
+            "(C) 325.5",
+            "(D) 424.1"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6616630413842639,
+        "ground_truth_mm": 260.0,
+        "ground_truth_pixel": 392.94925624991015
+    },
+    {
+        "image_id": "0139.png",
+        "question": "Determine the estimated value in millimeters for the abdominal circumference of the fetus depicted in this ultrasound image.",
+        "options": [
+            "(A) 442.8",
+            "(B) 339.2",
+            "(C) 269.0",
+            "(D) 167.3"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6560177563328189,
+        "ground_truth_mm": 268.8,
+        "ground_truth_pixel": 409.745006755014
+    },
+    {
+        "image_id": "0140.png",
+        "question": "What is your estimation of the fetal abdominal circumference in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 152.6",
+            "(B) 101.9",
+            "(C) 213.5",
+            "(D) 277.6"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6410284550891812,
+        "ground_truth_mm": 213.3,
+        "ground_truth_pixel": 332.74653926294934
+    },
+    {
+        "image_id": "0141.png",
+        "question": "How many millimeters do you estimate the abdominal circumference of the fetus to be in this ultrasound image?",
+        "options": [
+            "(A) 225.2",
+            "(B) 357.2",
+            "(C) 146.1",
+            "(D) 303.5"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7058442868249337,
+        "ground_truth_mm": 225.1,
+        "ground_truth_pixel": 318.9088644643662
+    },
+    {
+        "image_id": "0142.png",
+        "question": "From this ultrasound image, what would you estimate the abdominal circumference of the fetus to be in millimeters?",
+        "options": [
+            "(A) 89.7",
+            "(B) 282.5",
+            "(C) 158.4",
+            "(D) 222.9"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7008732395548473,
+        "ground_truth_mm": 222.6,
+        "ground_truth_pixel": 317.603794006149
+    },
+    {
+        "image_id": "0143.png",
+        "question": "Determine the estimated abdominal circumference (AC) of the fetus in this ultrasound image, expressed in millimeters.",
+        "options": [
+            "(A) 289.8",
+            "(B) 190.2",
+            "(C) 441.6",
+            "(D) 364.1"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.8163290920620971,
+        "ground_truth_mm": 290.0,
+        "ground_truth_pixel": 355.2488853085491
+    },
+    {
+        "image_id": "0144.png",
+        "question": "From the ultrasound image provided, can you approximate the fetal abdominal circumference in millimeters?",
+        "options": [
+            "(A) 279.2",
+            "(B) 177.0",
+            "(C) 441.2",
+            "(D) 388.0"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.830822313593608,
+        "ground_truth_mm": 279.4,
+        "ground_truth_pixel": 336.2933270189791
+    },
+    {
+        "image_id": "0145.png",
+        "question": "From the ultrasound image, can you determine the approximate measurement in millimeters of the fetal abdominal circumference?",
+        "options": [
+            "(A) 203.3",
+            "(B) 128.5",
+            "(C) 290.3",
+            "(D) 367.6"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.8131694253270793,
+        "ground_truth_mm": 290.1,
+        "ground_truth_pixel": 356.75222280192565
+    },
+    {
+        "image_id": "0146.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 247.7",
+            "(B) 479.6",
+            "(C) 159.0",
+            "(D) 356.1"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6569549350557456,
+        "ground_truth_mm": 356.0,
+        "ground_truth_pixel": 541.8940950185446
+    },
+    {
+        "image_id": "0147.png",
+        "question": "How many millimeters do you estimate the fetal abdominal circumference to be in this ultrasound image?",
+        "options": [
+            "(A) 247.3",
+            "(B) 574.1",
+            "(C) 363.8",
+            "(D) 493.8"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7105411289172826,
+        "ground_truth_mm": 364.1,
+        "ground_truth_pixel": 512.4263539181932
+    },
+    {
+        "image_id": "0148.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters as depicted in this ultrasound image.",
+        "options": [
+            "(A) 179.6",
+            "(B) 135.1",
+            "(C) 350.8",
+            "(D) 278.6"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6556112158071111,
+        "ground_truth_mm": 278.7,
+        "ground_truth_pixel": 425.0994999481475
+    },
+    {
+        "image_id": "0149.png",
+        "question": "How many millimeters do you estimate the fetal abdominal circumference to measure in this ultrasound image?",
+        "options": [
+            "(A) 286.1",
+            "(B) 190.7",
+            "(C) 387.2",
+            "(D) 138.1"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7117400927985102,
+        "ground_truth_mm": 286.0,
+        "ground_truth_pixel": 401.8320773183773
+    },
+    {
+        "image_id": "0150.png",
+        "question": "Can you determine the estimated abdominal circumference of the fetus in millimeters from this ultrasound image?",
+        "options": [
+            "(A) 245.8",
+            "(B) 111.2",
+            "(C) 329.0",
+            "(D) 169.1"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.650226196771999,
+        "ground_truth_mm": 245.7,
+        "ground_truth_pixel": 377.8685036372879
+    },
+    {
+        "image_id": "0151.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters as depicted in this ultrasound image.",
+        "options": [
+            "(A) 247.1",
+            "(B) 312.3",
+            "(C) 159.4",
+            "(D) 102.8"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6588463598369132,
+        "ground_truth_mm": 247.1,
+        "ground_truth_pixel": 375.0495032880893
+    },
+    {
+        "image_id": "0152.png",
+        "question": "From the ultrasound image provided, can you estimate the abdominal circumference of the fetus in millimeters?",
+        "options": [
+            "(A) 238.6",
+            "(B) 176.0",
+            "(C) 405.1",
+            "(D) 330.5"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5966056755572093,
+        "ground_truth_mm": 238.4,
+        "ground_truth_pixel": 399.5939190108149
+    },
+    {
+        "image_id": "0153.png",
+        "question": "From the provided ultrasound image, can you estimate the fetal abdominal circumference in millimeters?",
+        "options": [
+            "(A) 236.8",
+            "(B) 127.2",
+            "(C) 300.9",
+            "(D) 184.7"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5480866541929355,
+        "ground_truth_mm": 184.9,
+        "ground_truth_pixel": 337.35541375709573
+    },
+    {
+        "image_id": "0154.png",
+        "question": "From the ultrasound image, what would you estimate the fetal abdominal circumference to be in millimeters?",
+        "options": [
+            "(A) 200.4",
+            "(B) 139.3",
+            "(C) 257.9",
+            "(D) 87.2"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6054967255795031,
+        "ground_truth_mm": 200.2,
+        "ground_truth_pixel": 330.6376261711316
+    },
+    {
+        "image_id": "0155.png",
+        "question": "From the ultrasound image provided, can you estimate the abdominal circumference of the fetus in millimeters?",
+        "options": [
+            "(A) 168.7",
+            "(B) 346.6",
+            "(C) 258.9",
+            "(D) 406.2"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6135277701443643,
+        "ground_truth_mm": 258.9,
+        "ground_truth_pixel": 421.9857887428311
+    },
+    {
+        "image_id": "0156.png",
+        "question": "Determine the estimated measurement in millimeters for the fetal abdominal circumference as seen in this ultrasound image.",
+        "options": [
+            "(A) 254.9",
+            "(B) 173.6",
+            "(C) 413.1",
+            "(D) 346.7"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5529694324259395,
+        "ground_truth_mm": 254.8,
+        "ground_truth_pixel": 460.7849639756099
+    },
+    {
+        "image_id": "0157.png",
+        "question": "From the provided ultrasound image, can you estimate the fetal abdominal circumference in millimeters?",
+        "options": [
+            "(A) 195.2",
+            "(B) 348.5",
+            "(C) 260.9",
+            "(D) 111.3"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.608121106651041,
+        "ground_truth_mm": 260.9,
+        "ground_truth_pixel": 429.0263849528127
+    },
+    {
+        "image_id": "0158.png",
+        "question": "Assess the ultrasound image and provide an estimate of the fetal abdominal circumference in millimeters.",
+        "options": [
+            "(A) 108.7",
+            "(B) 259.8",
+            "(C) 362.4",
+            "(D) 186.4"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6070069500272438,
+        "ground_truth_mm": 259.7,
+        "ground_truth_pixel": 427.8369464935189
+    },
+    {
+        "image_id": "0159.png",
+        "question": "From the ultrasound image provided, can you estimate the abdominal circumference of the fetus in millimeters?",
+        "options": [
+            "(A) 82.2",
+            "(B) 186.2",
+            "(C) 215.3",
+            "(D) 136.8"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3769880127584081,
+        "ground_truth_mm": 137.0,
+        "ground_truth_pixel": 363.4067804903816
+    },
+    {
+        "image_id": "0160.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 127.4",
+            "(B) 58.8",
+            "(C) 77.4",
+            "(D) 166.3"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4422681491821997,
+        "ground_truth_mm": 127.3,
+        "ground_truth_pixel": 287.8344285822777
+    },
+    {
+        "image_id": "0161.png",
+        "question": "What is your estimation of the fetal abdominal circumference in millimeters based on the ultrasound image presented?",
+        "options": [
+            "(A) 206.9",
+            "(B) 134.6",
+            "(C) 92.2",
+            "(D) 177.4"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3316134241755346,
+        "ground_truth_mm": 134.5,
+        "ground_truth_pixel": 405.5927480450986
+    },
+    {
+        "image_id": "0162.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound provided.",
+        "options": [
+            "(A) 100.8",
+            "(B) 138.9",
+            "(C) 216.2",
+            "(D) 176.4"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.29057536009609397,
+        "ground_truth_mm": 138.8,
+        "ground_truth_pixel": 477.6729862920879
+    },
+    {
+        "image_id": "0163.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the provided ultrasound image.",
+        "options": [
+            "(A) 144.2",
+            "(B) 93.9",
+            "(C) 181.0",
+            "(D) 222.6"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.48392368421118076,
+        "ground_truth_mm": 144.0,
+        "ground_truth_pixel": 297.5675807947425
+    },
+    {
+        "image_id": "0164.png",
+        "question": "Can you provide an estimate of the fetal abdominal circumference in millimeters from this ultrasound image?",
+        "options": [
+            "(A) 73.4",
+            "(B) 119.6",
+            "(C) 55.4",
+            "(D) 151.9"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3845263758191605,
+        "ground_truth_mm": 119.6,
+        "ground_truth_pixel": 311.0319799135102
+    },
+    {
+        "image_id": "0165.png",
+        "question": "From the ultrasound image, what would you estimate the abdominal circumference of the fetus to be in millimeters?",
+        "options": [
+            "(A) 140.1",
+            "(B) 103.1",
+            "(C) 191.9",
+            "(D) 60.9"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.43511465927528414,
+        "ground_truth_mm": 139.9,
+        "ground_truth_pixel": 321.5244465286779
+    },
+    {
+        "image_id": "0166.png",
+        "question": "What would you estimate the measurement in millimeters of the fetal abdominal circumference to be from this ultrasound image?",
+        "options": [
+            "(A) 211.3",
+            "(B) 188.0",
+            "(C) 140.5",
+            "(D) 86.5"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5403233642156648,
+        "ground_truth_mm": 140.3,
+        "ground_truth_pixel": 259.6593249371326
+    },
+    {
+        "image_id": "0167.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from this ultrasound image.",
+        "options": [
+            "(A) 326.0",
+            "(B) 179.3",
+            "(C) 248.1",
+            "(D) 118.8"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.7564851009285843,
+        "ground_truth_mm": 248.2,
+        "ground_truth_pixel": 328.09634941300874
+    },
+    {
+        "image_id": "0170.png",
+        "question": "Determine the estimated measurement in millimeters for the abdominal circumference of the fetus in this ultrasound image.",
+        "options": [
+            "(A) 142.5",
+            "(B) 88.8",
+            "(C) 69.0",
+            "(D) 191.7"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.41304095352336173,
+        "ground_truth_mm": 142.5,
+        "ground_truth_pixel": 345.00210883311394
+    },
+    {
+        "image_id": "0171.png",
+        "question": "From the ultrasound provided, what would you estimate the fetal abdominal circumference to be in millimeters?",
+        "options": [
+            "(A) 153.1",
+            "(B) 206.2",
+            "(C) 102.4",
+            "(D) 255.0"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4696291336105474,
+        "ground_truth_mm": 153.3,
+        "ground_truth_pixel": 326.4277895653896
+    },
+    {
+        "image_id": "0172.png",
+        "question": "How many millimeters would you estimate the abdominal circumference of the fetus to be in this ultrasound image?",
+        "options": [
+            "(A) 63.4",
+            "(B) 103.1",
+            "(C) 146.2",
+            "(D) 195.8"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4312258459825478,
+        "ground_truth_mm": 146.3,
+        "ground_truth_pixel": 339.2653788333479
+    },
+    {
+        "image_id": "0173.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from this ultrasound image.",
+        "options": [
+            "(A) 103.3",
+            "(B) 202.1",
+            "(C) 236.1",
+            "(D) 145.3"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4471051909012137,
+        "ground_truth_mm": 145.1,
+        "ground_truth_pixel": 324.5321301403976
+    },
+    {
+        "image_id": "0174.png",
+        "question": "Determine the estimated measurement in millimeters of the fetal abdominal circumference from the ultrasound image provided.",
+        "options": [
+            "(A) 95.6",
+            "(B) 175.3",
+            "(C) 205.4",
+            "(D) 134.7"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5281379845966944,
+        "ground_truth_mm": 134.9,
+        "ground_truth_pixel": 255.4256727112984
+    },
+    {
+        "image_id": "0175.png",
+        "question": "How many millimeters do you estimate the abdominal circumference of the fetus to be in this ultrasound image?",
+        "options": [
+            "(A) 352.0",
+            "(B) 169.7",
+            "(C) 263.9",
+            "(D) 433.5"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6037850898148998,
+        "ground_truth_mm": 263.8,
+        "ground_truth_pixel": 436.910424669268
+    },
+    {
+        "image_id": "0176.png",
+        "question": "From the provided ultrasound image, can you determine the estimated abdominal circumference of the fetus in millimeters?",
+        "options": [
+            "(A) 263.5",
+            "(B) 410.0",
+            "(C) 338.0",
+            "(D) 166.9"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6002729386475004,
+        "ground_truth_mm": 263.5,
+        "ground_truth_pixel": 438.96698157625207
+    },
+    {
+        "image_id": "0177.png",
+        "question": "What would be your estimation of the fetal abdominal circumference in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 328.7",
+            "(B) 260.6",
+            "(C) 412.0",
+            "(D) 161.6"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.6031514449598716,
+        "ground_truth_mm": 260.8,
+        "ground_truth_pixel": 432.3955487122331
+    },
+    {
+        "image_id": "0178.png",
+        "question": "Determine the estimated measurement in millimeters of the fetal abdominal circumference depicted in this ultrasound image.",
+        "options": [
+            "(A) 153.1",
+            "(B) 107.9",
+            "(C) 61.8",
+            "(D) 209.6"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.43859054778686485,
+        "ground_truth_mm": 152.9,
+        "ground_truth_pixel": 348.6167241212468
+    },
+    {
+        "image_id": "0179.png",
+        "question": "What would you estimate the fetal abdominal circumference to be in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 87.8",
+            "(B) 158.1",
+            "(C) 184.4",
+            "(D) 120.0"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.48788225843160166,
+        "ground_truth_mm": 119.9,
+        "ground_truth_pixel": 245.75601577610823
+    },
+    {
+        "image_id": "0180.png",
+        "question": "What is your estimate for the abdominal circumference of the fetus in millimeters as seen in this ultrasound image?",
+        "options": [
+            "(A) 77.4",
+            "(B) 55.3",
+            "(C) 37.4",
+            "(D) 98.7"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.2834981767651242,
+        "ground_truth_mm": 77.4,
+        "ground_truth_pixel": 273.01762883690515
+    },
+    {
+        "image_id": "0181.png",
+        "question": "From the provided ultrasound image, what would you estimate the fetal abdominal circumference to be in millimeters?",
+        "options": [
+            "(A) 178.3",
+            "(B) 218.7",
+            "(C) 129.6",
+            "(D) 87.2"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4871755183012478,
+        "ground_truth_mm": 129.5,
+        "ground_truth_pixel": 265.81795499814694
+    },
+    {
+        "image_id": "0182.png",
+        "question": "What would you estimate the fetal abdominal circumference to be in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 96.9",
+            "(B) 56.3",
+            "(C) 180.8",
+            "(D) 130.1"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.43662623849888227,
+        "ground_truth_mm": 130.0,
+        "ground_truth_pixel": 297.73748926985934
+    },
+    {
+        "image_id": "0183.png",
+        "question": "From the ultrasound image provided, can you determine the estimated abdominal circumference of the fetus in millimeters?",
+        "options": [
+            "(A) 158.3",
+            "(B) 95.1",
+            "(C) 290.2",
+            "(D) 214.9"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5496627763970915,
+        "ground_truth_mm": 214.7,
+        "ground_truth_pixel": 390.6031283531829
+    },
+    {
+        "image_id": "0184.png",
+        "question": "Assess the provided ultrasound image and estimate the abdominal circumference of the fetus in millimeters.",
+        "options": [
+            "(A) 88.5",
+            "(B) 165.0",
+            "(C) 125.0",
+            "(D) 203.0"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.388128022919148,
+        "ground_truth_mm": 125.0,
+        "ground_truth_pixel": 322.0586832660601
+    },
+    {
+        "image_id": "0185.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 66.1",
+            "(B) 156.5",
+            "(C) 208.1",
+            "(D) 107.0"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5376916705418601,
+        "ground_truth_mm": 156.3,
+        "ground_truth_pixel": 290.6870397350368
+    },
+    {
+        "image_id": "0186.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 104.9",
+            "(B) 155.4",
+            "(C) 200.1",
+            "(D) 63.1"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4856555305525925,
+        "ground_truth_mm": 155.4,
+        "ground_truth_pixel": 319.97988332014154
+    },
+    {
+        "image_id": "0187.png",
+        "question": "What would you estimate the fetal abdominal circumference to be in millimeters from this ultrasound image?",
+        "options": [
+            "(A) 83.6",
+            "(B) 147.4",
+            "(C) 48.2",
+            "(D) 115.8"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.5360654851635859,
+        "ground_truth_mm": 115.6,
+        "ground_truth_pixel": 215.6452955831012
+    },
+    {
+        "image_id": "0188.png",
+        "question": "What would you estimate the fetal abdominal circumference to be in millimeters from this ultrasound image?",
+        "options": [
+            "(A) 77.8",
+            "(B) 117.5",
+            "(C) 151.3",
+            "(D) 49.1"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.39290978897355255,
+        "ground_truth_mm": 117.5,
+        "ground_truth_pixel": 299.05083379816006
+    },
+    {
+        "image_id": "0189.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters as depicted in this ultrasound image.",
+        "options": [
+            "(A) 128.1",
+            "(B) 55.7",
+            "(C) 85.9",
+            "(D) 166.0"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3217483374719986,
+        "ground_truth_mm": 128.0,
+        "ground_truth_pixel": 397.8264534502519
+    },
+    {
+        "image_id": "0190.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 72.3",
+            "(B) 224.7",
+            "(C) 164.4",
+            "(D) 104.1"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.46050656986379895,
+        "ground_truth_mm": 164.2,
+        "ground_truth_pixel": 356.5638597698278
+    },
+    {
+        "image_id": "0191.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from this ultrasound image.",
+        "options": [
+            "(A) 93.5",
+            "(B) 172.6",
+            "(C) 126.7",
+            "(D) 193.1"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.436901614583404,
+        "ground_truth_mm": 126.9,
+        "ground_truth_pixel": 290.4544084164169
+    },
+    {
+        "image_id": "0192.png",
+        "question": "How many millimeters do you estimate the abdominal circumference of the fetus to be in this ultrasound image?",
+        "options": [
+            "(A) 207.2",
+            "(B) 95.9",
+            "(C) 129.8",
+            "(D) 167.1"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3850384401363014,
+        "ground_truth_mm": 129.9,
+        "ground_truth_pixel": 337.3689129688354
+    },
+    {
+        "image_id": "0193.png",
+        "question": "Determine the estimated measurement in millimeters for the abdominal circumference of the fetus in this ultrasound image.",
+        "options": [
+            "(A) 84.7",
+            "(B) 129.9",
+            "(C) 207.0",
+            "(D) 172.7"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.47050083332042897,
+        "ground_truth_mm": 130.0,
+        "ground_truth_pixel": 276.30131722097303
+    },
+    {
+        "image_id": "0194.png",
+        "question": "Determine the estimated abdominal circumference of the fetus in millimeters from the ultrasound image provided.",
+        "options": [
+            "(A) 132.0",
+            "(B) 183.8",
+            "(C) 85.8",
+            "(D) 206.0"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3814238917795959,
+        "ground_truth_mm": 131.8,
+        "ground_truth_pixel": 345.5473105920697
+    },
+    {
+        "image_id": "0195.png",
+        "question": "Determine the estimated value in millimeters for the abdominal circumference of the fetus depicted in this ultrasound image.",
+        "options": [
+            "(A) 61.6",
+            "(B) 134.7",
+            "(C) 183.8",
+            "(D) 88.2"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.33670373011942756,
+        "ground_truth_mm": 134.6,
+        "ground_truth_pixel": 399.75797105739787
+    },
+    {
+        "image_id": "0196.png",
+        "question": "What would you estimate the measurement in millimeters for the fetal abdominal circumference to be in this ultrasound image?",
+        "options": [
+            "(A) 115.7",
+            "(B) 159.7",
+            "(C) 82.9",
+            "(D) 186.0"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.4315842082430789,
+        "ground_truth_mm": 115.8,
+        "ground_truth_pixel": 268.3138024706839
+    },
+    {
+        "image_id": "0197.png",
+        "question": "Determine the estimated measurement in millimeters of the fetal abdominal circumference based on this ultrasound image.",
+        "options": [
+            "(A) 172.0",
+            "(B) 80.2",
+            "(C) 123.7",
+            "(D) 54.3"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.3155669358154586,
+        "ground_truth_mm": 123.7,
+        "ground_truth_pixel": 391.9929053414484
+    }
+]

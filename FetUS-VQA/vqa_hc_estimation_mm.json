@@ -1,0 +1,1127 @@
+[
+    {
+        "image_id": "patient001_DZA_plane1.png",
+        "question": "Can you assess the fetal head circumference as depicted in this ultrasound and provide an estimate in millimeters?",
+        "options": [
+            "(A) 37.5",
+            "(B) 91.6",
+            "(C) 56.8",
+            "(D) 125.5"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 91.5292391890271,
+        "ground_truth_pixel": 646.7338427852328
+    },
+    {
+        "image_id": "patient001_EGY_plane1.png",
+        "question": "Using the provided ultrasound image, can you assess and estimate the fetal head circumference in millimeters?",
+        "options": [
+            "(A) 181.4",
+            "(B) 113.8",
+            "(C) 293.7",
+            "(D) 251.5"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 181.4037446580177,
+        "ground_truth_pixel": 1281.775549734666
+    },
+    {
+        "image_id": "patient001_MWI_plane1.png",
+        "question": "Can you approximate the fetal head circumference in millimeters from the provided ultrasound image?",
+        "options": [
+            "(A) 70.1",
+            "(B) 99.6",
+            "(C) 193.3",
+            "(D) 149.5"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 149.39009193659572,
+        "ground_truth_pixel": 1055.571193295535
+    },
+    {
+        "image_id": "patient002_EGY_plane1.png",
+        "question": "Can you determine the estimated circumference of the fetal head in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 110.1",
+            "(B) 209.6",
+            "(C) 155.7",
+            "(D) 69.8"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 155.70807832317618,
+        "ground_truth_pixel": 1100.21327325448
+    },
+    {
+        "image_id": "patient002_MWI_plane1.png",
+        "question": "Can you calculate the estimated head circumference of the fetus in this ultrasound image, expressed in millimeters?",
+        "options": [
+            "(A) 127.7",
+            "(B) 173.8",
+            "(C) 83.8",
+            "(D) 193.9"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 127.69243301451397,
+        "ground_truth_pixel": 902.258323457942
+    },
+    {
+        "image_id": "patient003_EGY_plane1.png",
+        "question": "Can you determine the estimated measurement in millimeters for the head circumference of the fetus displayed in this ultrasound image?",
+        "options": [
+            "(A) 96.2",
+            "(B) 146.2",
+            "(C) 242.7",
+            "(D) 202.0"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 146.18205123020928,
+        "ground_truth_pixel": 1032.903589891032
+    },
+    {
+        "image_id": "patient003_MWI_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 85.1",
+            "(B) 187.7",
+            "(C) 151.7",
+            "(D) 118.6"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 118.62464226868943,
+        "ground_truth_pixel": 838.1864792409465
+    },
+    {
+        "image_id": "patient004_DZA_plane1.png",
+        "question": "Can you determine the estimated head circumference of the fetus in millimeters from this ultrasound image?",
+        "options": [
+            "(A) 145.3",
+            "(B) 87.9",
+            "(C) 53.1",
+            "(D) 121.9"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 87.85398548926702,
+        "ground_truth_pixel": 620.7649724054883
+    },
+    {
+        "image_id": "patient004_EGY_plane1.png",
+        "question": "Can you assess the fetal head circumference from this ultrasound and provide the estimate in millimeters?",
+        "options": [
+            "(A) 54.9",
+            "(B) 129.1",
+            "(C) 174.2",
+            "(D) 92.0"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 129.00294138149928,
+        "ground_truth_pixel": 911.5182071813524
+    },
+    {
+        "image_id": "patient004_MWI_plane1.png",
+        "question": "Can you provide an estimate for the fetal head circumference in millimeters based on the provided ultrasound image?",
+        "options": [
+            "(A) 55.8",
+            "(B) 166.2",
+            "(C) 84.3",
+            "(D) 128.2"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 128.28008418919237,
+        "ground_truth_pixel": 906.4105911462173
+    },
+    {
+        "image_id": "patient005_EGY_plane1.png",
+        "question": "Can you assess the fetal head circumference depicted in this ultrasound image and provide an estimate in millimeters?",
+        "options": [
+            "(A) 197.3",
+            "(B) 106.4",
+            "(C) 147.3",
+            "(D) 67.2"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 147.372593569209,
+        "ground_truth_pixel": 1041.3158090760912
+    },
+    {
+        "image_id": "patient005_MWI_plane1.png",
+        "question": "From the provided ultrasound image, what would you estimate the head circumference (HC) of the fetus to be in millimeters?",
+        "options": [
+            "(A) 115.1",
+            "(B) 52.8",
+            "(C) 159.1",
+            "(D) 83.8"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 115.10808103903291,
+        "ground_truth_pixel": 813.3389094632882
+    },
+    {
+        "image_id": "patient006_EGY_plane1.png",
+        "question": "Could you provide an estimation of the fetal head circumference in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 109.7",
+            "(B) 182.3",
+            "(C) 240.6",
+            "(D) 281.8"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 182.287922386709,
+        "ground_truth_pixel": 1288.0230359505265
+    },
+    {
+        "image_id": "patient007_DZA_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference measured in millimeters from the ultrasound image presented?",
+        "options": [
+            "(A) 109.5",
+            "(B) 65.8",
+            "(C) 140.8",
+            "(D) 179.3"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 109.54482709781728,
+        "ground_truth_pixel": 774.0296719816789
+    },
+    {
+        "image_id": "patient007_EGY_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters as observed in this ultrasound image?",
+        "options": [
+            "(A) 184.4",
+            "(B) 67.6",
+            "(C) 112.4",
+            "(D) 150.0"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 112.40707585732378,
+        "ground_truth_pixel": 794.2539539231027
+    },
+    {
+        "image_id": "patient007_MWI_plane1.png",
+        "question": "Can you provide an estimate of the fetal head circumference in millimeters from the ultrasound image presented?",
+        "options": [
+            "(A) 145.2",
+            "(B) 111.0",
+            "(C) 72.7",
+            "(D) 182.9"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 111.0080657749638,
+        "ground_truth_pixel": 784.3687284511486
+    },
+    {
+        "image_id": "patient008_EGY_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters as viewed in this ultrasound image?",
+        "options": [
+            "(A) 61.4",
+            "(B) 149.2",
+            "(C) 108.3",
+            "(D) 207.8"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 149.22025637281135,
+        "ground_truth_pixel": 1054.3711570253654
+    },
+    {
+        "image_id": "patient008_MWI_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters based on the ultrasound image presented?",
+        "options": [
+            "(A) 129.8",
+            "(B) 158.9",
+            "(C) 103.7",
+            "(D) 69.6"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 103.79064353340743,
+        "ground_truth_pixel": 733.3713503166547
+    },
+    {
+        "image_id": "patient009_EGY_plane1.png",
+        "question": "Could you provide an estimate of the fetal head circumference measured in millimeters from the ultrasound image presented?",
+        "options": [
+            "(A) 218.5",
+            "(B) 135.0",
+            "(C) 188.1",
+            "(D) 82.5"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 135.05382211961046,
+        "ground_truth_pixel": 954.272952950756
+    },
+    {
+        "image_id": "patient009_MWI_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters based on the ultrasound image presented?",
+        "options": [
+            "(A) 50.5",
+            "(B) 104.0",
+            "(C) 131.2",
+            "(D) 67.8"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 103.96934815971883,
+        "ground_truth_pixel": 734.6340542429834
+    },
+    {
+        "image_id": "patient010_EGY_plane1.png",
+        "question": "Could you provide an estimate of the fetal head circumference in millimeters from the ultrasound image presented?",
+        "options": [
+            "(A) 129.1",
+            "(B) 99.6",
+            "(C) 79.3",
+            "(D) 48.0"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 79.27431942986962,
+        "ground_truth_pixel": 560.1421544997395
+    },
+    {
+        "image_id": "patient011_EGY_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters based on the ultrasound displayed?",
+        "options": [
+            "(A) 148.7",
+            "(B) 70.2",
+            "(C) 103.2",
+            "(D) 192.6"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 148.77108999996102,
+        "ground_truth_pixel": 1051.1974051517868
+    },
+    {
+        "image_id": "patient011_MWI_plane1.png",
+        "question": "Can you assess the fetal head circumference from this ultrasound image and provide an estimate in millimeters?",
+        "options": [
+            "(A) 97.8",
+            "(B) 34.8",
+            "(C) 54.1",
+            "(D) 76.4"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 76.37432507144706,
+        "ground_truth_pixel": 539.6511670066088
+    },
+    {
+        "image_id": "patient012_DZA_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 58.0",
+            "(B) 113.5",
+            "(C) 132.9",
+            "(D) 87.5"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 87.52595997826457,
+        "ground_truth_pixel": 618.4471862953679
+    },
+    {
+        "image_id": "patient012_EGY_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference, expressed in millimeters, from the ultrasound image presented?",
+        "options": [
+            "(A) 171.5",
+            "(B) 125.4",
+            "(C) 233.7",
+            "(D) 81.5"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 171.5527721125919,
+        "ground_truth_pixel": 1212.169843558985
+    },
+    {
+        "image_id": "patient012_MWI_plane1.png",
+        "question": "Can you assess the fetal head circumference from this ultrasound image and provide an estimate in millimeters?",
+        "options": [
+            "(A) 79.3",
+            "(B) 169.3",
+            "(C) 52.2",
+            "(D) 124.4"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 124.39315569671288,
+        "ground_truth_pixel": 878.9460538809055
+    },
+    {
+        "image_id": "patient013_EGY_plane1.png",
+        "question": "Can you determine the estimated head circumference of the fetus depicted in this ultrasound image, expressed in millimeters?",
+        "options": [
+            "(A) 52.9",
+            "(B) 114.9",
+            "(C) 157.1",
+            "(D) 69.9"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 114.9342969983157,
+        "ground_truth_pixel": 812.1109737624824
+    },
+    {
+        "image_id": "patient013_MWI_plane1.png",
+        "question": "Can you determine the estimated head circumference of the fetus in this ultrasound image, expressed in millimeters?",
+        "options": [
+            "(A) 195.0",
+            "(B) 159.1",
+            "(C) 123.3",
+            "(D) 87.0"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 123.3340496269402,
+        "ground_truth_pixel": 871.4625464849064
+    },
+    {
+        "image_id": "patient014_DZA_plane1.png",
+        "question": "Could you provide an estimation of the fetal head circumference in millimeters from the displayed ultrasound image?",
+        "options": [
+            "(A) 96.5",
+            "(B) 126.9",
+            "(C) 39.2",
+            "(D) 66.5"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 96.52873850169446,
+        "ground_truth_pixel": 682.0596625028638
+    },
+    {
+        "image_id": "patient014_EGY_plane1.png",
+        "question": "Can you determine the estimated head circumference of the fetus in this ultrasound image, expressed in millimeters?",
+        "options": [
+            "(A) 82.5",
+            "(B) 131.5",
+            "(C) 53.6",
+            "(D) 175.5"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 131.4169340424454,
+        "ground_truth_pixel": 928.575169130362
+    },
+    {
+        "image_id": "patient015_EGY_plane1.png",
+        "question": "Could you determine the estimated head circumference of the fetus in this ultrasound image, expressed in millimeters?",
+        "options": [
+            "(A) 125.2",
+            "(B) 64.4",
+            "(C) 46.1",
+            "(D) 94.1"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 94.04439622434087,
+        "ground_truth_pixel": 664.5056192041043
+    },
+    {
+        "image_id": "patient015_MWI_plane1.png",
+        "question": "Can you approximate the head circumference of the fetus in this ultrasound image, measured in millimeters?",
+        "options": [
+            "(A) 63.1",
+            "(B) 101.6",
+            "(C) 41.6",
+            "(D) 141.5"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 101.57549599132746,
+        "ground_truth_pixel": 717.7194024263525
+    },
+    {
+        "image_id": "patient016_DZA_plane1.png",
+        "question": "Can you provide an estimate of the fetal head circumference in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 42.7",
+            "(B) 138.8",
+            "(C) 104.4",
+            "(D) 75.9"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 104.47513751902528,
+        "ground_truth_pixel": 738.2078968629203
+    },
+    {
+        "image_id": "patient016_EGY_plane1.png",
+        "question": "Can you approximate the fetal head circumference in millimeters based on the provided ultrasound image?",
+        "options": [
+            "(A) 243.7",
+            "(B) 144.8",
+            "(C) 184.0",
+            "(D) 100.8"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 144.75574919391968,
+        "ground_truth_pixel": 1022.8255229795727
+    },
+    {
+        "image_id": "patient016_MWI_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters based on the ultrasound image presented?",
+        "options": [
+            "(A) 62.1",
+            "(B) 160.6",
+            "(C) 125.7",
+            "(D) 84.2"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 125.74067155197213,
+        "ground_truth_pixel": 888.4674277610711
+    },
+    {
+        "image_id": "patient017_EGY_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters as observed in this ultrasound image?",
+        "options": [
+            "(A) 128.4",
+            "(B) 96.9",
+            "(C) 64.3",
+            "(D) 41.9"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 96.87870429851056,
+        "ground_truth_pixel": 684.5324758532604
+    },
+    {
+        "image_id": "patient017_MWI_plane1.png",
+        "question": "Can you gauge the estimated head circumference of the fetus in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 77.4",
+            "(B) 138.1",
+            "(C) 50.1",
+            "(D) 109.1"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 109.06460795924669,
+        "ground_truth_pixel": 770.6365052557393
+    },
+    {
+        "image_id": "patient018_DZA_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters from the ultrasound image presented?",
+        "options": [
+            "(A) 41.0",
+            "(B) 94.3",
+            "(C) 128.9",
+            "(D) 58.6"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 94.29054914001314,
+        "ground_truth_pixel": 666.2449040760864
+    },
+    {
+        "image_id": "patient018_EGY_plane1.png",
+        "question": "Can you determine the estimated head circumference of the fetus in this ultrasound image expressed in millimeters?",
+        "options": [
+            "(A) 92.3",
+            "(B) 149.9",
+            "(C) 240.6",
+            "(D) 208.2"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 149.86096767483818,
+        "ground_truth_pixel": 1058.8983407553642
+    },
+    {
+        "image_id": "patient019_EGY_plane1.png",
+        "question": "Can you determine the estimated circumference of the fetal head in millimeters from the provided ultrasound image?",
+        "options": [
+            "(A) 89.9",
+            "(B) 68.2",
+            "(C) 145.5",
+            "(D) 203.2"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 145.53496507245367,
+        "ground_truth_pixel": 1028.3313622496098
+    },
+    {
+        "image_id": "patient019_MWI_plane1.png",
+        "question": "In this ultrasound image, can you provide an estimate of the fetal head circumference measured in millimeters?",
+        "options": [
+            "(A) 145.5",
+            "(B) 50.1",
+            "(C) 73.2",
+            "(D) 104.2"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 104.09620717194915,
+        "ground_truth_pixel": 735.5304237222732
+    },
+    {
+        "image_id": "patient020_EGY_plane1.png",
+        "question": "Can you determine the approximate head circumference in millimeters for the fetus depicted in this ultrasound image?",
+        "options": [
+            "(A) 93.8",
+            "(B) 39.8",
+            "(C) 124.3",
+            "(D) 57.5"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 93.86843605768743,
+        "ground_truth_pixel": 663.2623072770612
+    },
+    {
+        "image_id": "patient020_MWI_plane1.png",
+        "question": "In this ultrasound image, what is your estimation of the fetal head circumference expressed in millimeters?",
+        "options": [
+            "(A) 74.7",
+            "(B) 179.9",
+            "(C) 106.3",
+            "(D) 146.6"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 106.35013237641311,
+        "ground_truth_pixel": 751.4563695921283
+    },
+    {
+        "image_id": "patient022_MWI_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 119.9",
+            "(B) 75.3",
+            "(C) 102.6",
+            "(D) 51.5"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 75.26029081074375,
+        "ground_truth_pixel": 531.7795440716568
+    },
+    {
+        "image_id": "patient023_DZA_plane1.png",
+        "question": "Can you determine the estimated head circumference of the fetus in this ultrasound image, expressed in millimeters?",
+        "options": [
+            "(A) 168.3",
+            "(B) 137.1",
+            "(C) 60.1",
+            "(D) 99.1"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 99.07311869959022,
+        "ground_truth_pixel": 700.0379260334215
+    },
+    {
+        "image_id": "patient023_EGY_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 153.6",
+            "(B) 75.9",
+            "(C) 209.7",
+            "(D) 104.7"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 153.58661287344017,
+        "ground_truth_pixel": 1085.223270990719
+    },
+    {
+        "image_id": "patient023_MWI_plane1.png",
+        "question": "Could you provide an estimate of the fetal head circumference in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 125.5",
+            "(B) 209.6",
+            "(C) 86.2",
+            "(D) 163.0"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 125.48779744280807,
+        "ground_truth_pixel": 886.680651799536
+    },
+    {
+        "image_id": "patient024_DZA_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 132.5",
+            "(B) 157.1",
+            "(C) 65.8",
+            "(D) 94.8"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 94.88119731031966,
+        "ground_truth_pixel": 670.4183481503621
+    },
+    {
+        "image_id": "patient024_EGY_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters from this ultrasound image?",
+        "options": [
+            "(A) 163.5",
+            "(B) 257.0",
+            "(C) 221.8",
+            "(D) 112.2"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 163.46341806484304,
+        "ground_truth_pixel": 1155.0115073234304
+    },
+    {
+        "image_id": "patient024_MWI_plane1.png",
+        "question": "From the provided ultrasound image, what is your estimation of the fetal head circumference measured in millimeters?",
+        "options": [
+            "(A) 85.6",
+            "(B) 165.7",
+            "(C) 125.5",
+            "(D) 57.2"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 125.48657994903526,
+        "ground_truth_pixel": 886.6720491449828
+    },
+    {
+        "image_id": "patient025_EGY_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 67.6",
+            "(B) 204.5",
+            "(C) 111.8",
+            "(D) 155.5"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 155.53782394671953,
+        "ground_truth_pixel": 1099.0102777077848
+    },
+    {
+        "image_id": "patient026_EGY_plane1.png",
+        "question": "Can you provide an estimate of the fetal head circumference in millimeters based on this ultrasound image?",
+        "options": [
+            "(A) 108.1",
+            "(B) 67.9",
+            "(C) 190.9",
+            "(D) 148.6"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 148.54805026925825,
+        "ground_truth_pixel": 1049.6214350748007
+    },
+    {
+        "image_id": "patient026_MWI_plane1.png",
+        "question": "Can you assess the ultrasound image and provide an estimate of the fetal head circumference measured in millimeters?",
+        "options": [
+            "(A) 51.7",
+            "(B) 77.7",
+            "(C) 108.7",
+            "(D) 142.8"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 108.68109512115163,
+        "ground_truth_pixel": 767.9266528223934
+    },
+    {
+        "image_id": "patient027_DZA_plane1.png",
+        "question": "Using the provided ultrasound image, can you determine the estimated head circumference of the fetus in millimeters?",
+        "options": [
+            "(A) 89.4",
+            "(B) 43.0",
+            "(C) 121.4",
+            "(D) 63.8"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 89.43612865040474,
+        "ground_truth_pixel": 631.9441926798511
+    },
+    {
+        "image_id": "patient027_MWI_plane1.png",
+        "question": "Can you provide an estimate of the fetal head circumference in millimeters from this ultrasound image?",
+        "options": [
+            "(A) 191.6",
+            "(B) 117.7",
+            "(C) 79.0",
+            "(D) 164.0"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 117.76356978565006,
+        "ground_truth_pixel": 832.1022517218845
+    },
+    {
+        "image_id": "patient028_EGY_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference measured in millimeters from the ultrasound image presented?",
+        "options": [
+            "(A) 86.5",
+            "(B) 64.5",
+            "(C) 41.2",
+            "(D) 100.3"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 64.57547802813892,
+        "ground_truth_pixel": 456.2820299268738
+    },
+    {
+        "image_id": "patient029_MWI_plane1.png",
+        "question": "Could you provide an estimation of the fetal head circumference in millimeters based on the ultrasound image presented?",
+        "options": [
+            "(A) 48.8",
+            "(B) 105.9",
+            "(C) 143.2",
+            "(D) 76.1"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 105.84148917299855,
+        "ground_truth_pixel": 747.8623620764369
+    },
+    {
+        "image_id": "patient030_DZA_plane1.png",
+        "question": "Can you provide an estimate for the fetal head circumference in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 123.0",
+            "(B) 63.0",
+            "(C) 46.6",
+            "(D) 98.2"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 98.2286006915741,
+        "ground_truth_pixel": 694.0706703076569
+    },
+    {
+        "image_id": "patient031_DZA_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters from the ultrasound image presented?",
+        "options": [
+            "(A) 88.2",
+            "(B) 115.5",
+            "(C) 140.5",
+            "(D) 58.3"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 88.16435807771524,
+        "ground_truth_pixel": 622.9580252332056
+    },
+    {
+        "image_id": "patient031_MWI_plane1.png",
+        "question": "Could you determine the estimated head circumference of the fetus in millimeters from the provided ultrasound image?",
+        "options": [
+            "(A) 192.2",
+            "(B) 93.7",
+            "(C) 167.1",
+            "(D) 125.4"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 125.40052876489392,
+        "ground_truth_pixel": 886.0640225352454
+    },
+    {
+        "image_id": "patient033_DZA_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 58.9",
+            "(B) 119.6",
+            "(C) 167.0",
+            "(D) 75.1"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 119.52595067516896,
+        "ground_truth_pixel": 844.5550086248006
+    },
+    {
+        "image_id": "patient033_MWI_plane1.png",
+        "question": "Can you assess the approximate circumference of the fetal head in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 118.0",
+            "(B) 164.9",
+            "(C) 198.4",
+            "(D) 78.1"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 117.96616685456843,
+        "ground_truth_pixel": 833.5337765775431
+    },
+    {
+        "image_id": "patient034_DZA_plane1.png",
+        "question": "Can you provide an estimate of the fetal head circumference in millimeters based on the ultrasound image presented?",
+        "options": [
+            "(A) 74.6",
+            "(B) 108.8",
+            "(C) 172.0",
+            "(D) 138.6"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 108.80073233732695,
+        "ground_truth_pixel": 768.771994018745
+    },
+    {
+        "image_id": "patient034_MWI_plane1.png",
+        "question": "Can you provide an estimate of the fetal head circumference in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 199.6",
+            "(B) 118.0",
+            "(C) 157.2",
+            "(D) 82.2"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 118.10161368141408,
+        "ground_truth_pixel": 834.4908264513876
+    },
+    {
+        "image_id": "patient035_DZA_plane1.png",
+        "question": "Could you provide an estimation of the fetal head circumference in millimeters as seen in this ultrasound image?",
+        "options": [
+            "(A) 85.3",
+            "(B) 137.0",
+            "(C) 111.5",
+            "(D) 57.6"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 85.33951739204053,
+        "ground_truth_pixel": 602.9980639346145
+    },
+    {
+        "image_id": "patient036_DZA_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 118.5",
+            "(B) 108.3",
+            "(C) 79.0",
+            "(D) 59.2"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 78.97820328894481,
+        "ground_truth_pixel": 558.0498358982975
+    },
+    {
+        "image_id": "patient038_DZA_plane1.png",
+        "question": "Can you provide an estimated measurement in millimeters for the head circumference of the fetus depicted in this ultrasound image?",
+        "options": [
+            "(A) 91.4",
+            "(B) 149.5",
+            "(C) 117.5",
+            "(D) 67.6"
+        ],
+        "answer": "A",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 91.43372966225829,
+        "ground_truth_pixel": 646.0589847418679
+    },
+    {
+        "image_id": "patient041_DZA_plane1.png",
+        "question": "Assess the ultrasound image and provide an estimation of the fetal head circumference measured in millimeters.",
+        "options": [
+            "(A) 126.7",
+            "(B) 97.1",
+            "(C) 64.5",
+            "(D) 150.2"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 97.11546809970464,
+        "ground_truth_pixel": 686.2054184488222
+    },
+    {
+        "image_id": "patient042_DZA_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters from this ultrasound image?",
+        "options": [
+            "(A) 50.0",
+            "(B) 74.7",
+            "(C) 156.0",
+            "(D) 121.7"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 121.69316088152571,
+        "ground_truth_pixel": 859.8682374607342
+    },
+    {
+        "image_id": "patient044_DZA_plane1.png",
+        "question": "Could you provide an estimation of the fetal head circumference in millimeters as seen in this ultrasound image?",
+        "options": [
+            "(A) 218.4",
+            "(B) 99.1",
+            "(C) 174.8",
+            "(D) 138.6"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 138.52026447494308,
+        "ground_truth_pixel": 978.7663892026169
+    },
+    {
+        "image_id": "patient045_DZA_plane1.png",
+        "question": "Can you determine the estimated head circumference of the fetus in this ultrasound image, measured in millimeters?",
+        "options": [
+            "(A) 60.3",
+            "(B) 122.6",
+            "(C) 157.1",
+            "(D) 95.1"
+        ],
+        "answer": "D",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 95.16712892673253,
+        "ground_truth_pixel": 672.4387042102936
+    },
+    {
+        "image_id": "patient048_DZA_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters as depicted in this ultrasound image?",
+        "options": [
+            "(A) 57.5",
+            "(B) 138.4",
+            "(C) 83.8",
+            "(D) 110.8"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 83.79673926487928,
+        "ground_truth_pixel": 592.0969919320012
+    },
+    {
+        "image_id": "patient051_DZA_plane1.png",
+        "question": "Can you determine the estimated measurement in millimeters for the head circumference of the fetus depicted in this ultrasound image?",
+        "options": [
+            "(A) 40.1",
+            "(B) 99.4",
+            "(C) 134.0",
+            "(D) 67.4"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 99.39464969070973,
+        "ground_truth_pixel": 702.3098227005817
+    },
+    {
+        "image_id": "patient052_DZA_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters from the ultrasound image presented?",
+        "options": [
+            "(A) 144.1",
+            "(B) 94.0",
+            "(C) 124.1",
+            "(D) 63.8"
+        ],
+        "answer": "B",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 93.9866915689874,
+        "ground_truth_pixel": 664.0978855243095
+    },
+    {
+        "image_id": "patient053_DZA_plane1.png",
+        "question": "Can you provide an estimation of the fetal head circumference in millimeters as observed in this ultrasound image?",
+        "options": [
+            "(A) 123.7",
+            "(B) 38.1",
+            "(C) 91.6",
+            "(D) 68.4"
+        ],
+        "answer": "C",
+        "unit": "mm",
+        "scale_mm_per_pixel": 0.141525358863,
+        "ground_truth_mm": 91.62688723312672,
+        "ground_truth_pixel": 647.4238113172621
+    }
+]
