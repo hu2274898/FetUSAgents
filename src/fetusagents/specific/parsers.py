@@ -45,6 +45,21 @@ def make_mm_message(text: str, image_path: str) -> MultiModalMessage:
 
 
 
+def _question_text(item: dict) -> str:
+    question = item.get("question")
+    if isinstance(question, str) and question.strip():
+        return question
+    # Older Plane Multi exports nested the stem and duplicated the options.
+    if isinstance(question, dict):
+        for key in ("question", "text", "query"):
+            stem = question.get(key)
+            if isinstance(stem, str) and stem.strip():
+                text = " ".join(stem.split())
+                options = ", ".join(item.get("options", []))
+                return f"{text} {options}" if options else text
+    raise ValueError(f"Missing or invalid question for image {item['image_id']}")
+
+
 def load_vqa_dataset(json_path: str, image_dir: str, task_name: str) -> List[VQASample]:
     with open(json_path, "r", encoding="utf-8") as f:
         data = json.load(f)
@@ -60,7 +75,7 @@ def load_vqa_dataset(json_path: str, image_dir: str, task_name: str) -> List[VQA
         out.append(
             VQASample(
                 image_id=item["image_id"],
-                question=item["question"],
+                question=_question_text(item),
                 options=item.get("options", []),
                 answer=str(item["answer"]).strip().upper(),
                 image_dir=image_dir,

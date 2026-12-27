@@ -430,16 +430,7 @@
     },
     {
         "image_id": "patient048_DZA_plane3",
-        "question": {
-            "type": "Multi-choice",
-            "question": "Which anatomical plane is shown in the ultrasound image?",
-            "options": {
-                "A": "Fetal abdomen",
-                "B": "Fetal femur",
-                "C": "Fetal brain",
-                "D": "Fetal thorax"
-            }
-        },
+        "question": "Which anatomical plane is shown in the ultrasound image? (A) Fetal abdomen, (B) Fetal femur, (C) Fetal brain, (D) Fetal thorax",
         "options": [
             "(A) Fetal abdomen",
             "(B) Fetal femur",
@@ -1726,16 +1717,7 @@
     },
     {
         "image_id": "patient022_UGA_plane2",
-        "question": {
-            "type": "Multi-choice",
-            "question": "Which anatomical plane is shown in the fetal ultrasound image?",
-            "options": {
-                "A": "Fetal abdomen",
-                "B": "Fetal femur",
-                "C": "Fetal brain",
-                "D": "Fetal thorax"
-            }
-        },
+        "question": "Which anatomical plane is shown in the fetal ultrasound image? (A) Fetal abdomen, (B) Fetal femur, (C) Fetal brain, (D) Fetal thorax",
         "options": [
             "(A) Fetal abdomen",
             "(B) Fetal femur",

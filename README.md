@@ -24,6 +24,8 @@
 | Plane Classification | [FETAL PLANES DB](https://zenodo.org/records/3904280) | [African-Data](https://zenodo.org/records/7540448) | [VQA_Binary](https://github.com/hu2274898/FetUSAgents/blob/main/FetUS-VQA/vqa_plane_binary.json) & [VQA_Multi](https://github.com/hu2274898/FetUSAgents/blob/main/FetUS-VQA/vqa_plane_multi.json)|
 | Stomach Segmentation | [Abdominal Structures](https://data.mendeley.com/datasets/4gcpm9dsc3/1) | [Stomach-Data](https://zenodo.org/records/14093338) | [VQA](https://github.com/hu2274898/FetUSAgents/blob/main/FetUS-VQA/vqa_stomach_estimation.json) |
 
+See the [Plane Multi formatting history](FetUS-VQA/plane_multi_history.md) for the corrected question fields, affected image IDs and file checksums.
+
 ## 2. Installation
 ### 2.1 Clone
 ```bash
