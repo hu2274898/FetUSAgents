@@ -21,6 +21,7 @@ from .tools_for_sample import (
     run_aop_binary_tool_for_sample,
     run_brain_subplane_binary_tool_for_sample,
     run_brain_subplane_tool_for_sample,
+    run_ga_range_multi_tool_for_sample,
     run_ga_trimester_binary_tool_for_sample,
     run_ga_trimester_multi_tool_for_sample,
     run_hc_pixel_tool_for_sample,
@@ -50,7 +51,7 @@ class SpecificExpert(ToolAgent):
 
 
 def build_specific_experts() -> Dict[str, SpecificExpert]:
-    """Build the ten specific-VQA expert agents."""
+    """Build the specific-VQA expert agents."""
     return {
         "plane_classification": SpecificExpert(
             name="plane_classification",
@@ -81,6 +82,12 @@ def build_specific_experts() -> Dict[str, SpecificExpert]:
             description="Yes/No on whether the image's gestational age is within the trimester asked about.",
             tools=["GA-RadImageNet", "GA-FetalCLIP", "GA-ConvNeXt"],
             runner=run_ga_trimester_binary_tool_for_sample,
+        ),
+        "ga_range_multi": SpecificExpert(
+            name="ga_range_multi",
+            description="Select the gestational-age range in completed weeks.",
+            tools=["GA-RadImageNet", "GA-FetalCLIP", "GA-ConvNeXt"],
+            runner=run_ga_range_multi_tool_for_sample,
         ),
         "ga_trimester_multi": SpecificExpert(
             name="ga_trimester_multi",

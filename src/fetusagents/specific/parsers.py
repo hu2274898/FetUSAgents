@@ -6,13 +6,14 @@ suite under ``tests/`` (indirectly via specific_vqa.run_single).
 """
 from __future__ import annotations
 
+import csv
 import json
 import os
 import re
 import shutil
 import tempfile
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Callable, Dict, List, Optional, Tuple
 
 try:
     import numpy as np
@@ -26,7 +27,9 @@ from ..core.label_normalize import (
     normalize_brain_subplane as _normalize_brain_subplane,
     normalize_plane as _normalize_plane,
 )
-from .types import AgentVote, DEFAULT_PIXEL_SIZE_MM, VQASample
+from ..routing import parse_options
+from ..vqa_inputs import BRAIN_CANONICAL_TO_OPTION, GA_RANGES, GA_TASKS, positive_pixel_size
+from .types import AgentVote, DEFAULT_PIXEL_SIZE_MM, TaskSpec, VQASample
 
 
 def normalize_space(text: str) -> str:
@@ -67,10 +70,16 @@ def load_vqa_dataset(json_path: str, image_dir: str, task_name: str) -> List[VQA
     out: List[VQASample] = []
     for item in data:
         px = item.get("pixel_size", None)
-        try:
-            px = float(px) if px is not None else None
-        except Exception:
-            px = None
+        if task_name in GA_TASKS:
+            try:
+                px = positive_pixel_size(px)
+            except ValueError as exc:
+                raise ValueError(f"{item['image_id']}: {exc}") from exc
+        else:
+            try:
+                px = float(px) if px is not None else None
+            except (TypeError, ValueError, OverflowError):
+                px = None
 
         out.append(
             VQASample(
@@ -112,9 +121,10 @@ def ensure_single_image_case_dir(
 
     px = DEFAULT_PIXEL_SIZE_MM if pixel_size_mm is None else float(pixel_size_mm)
 
-    with open(os.path.join(tmp_dir, "pixel_size.csv"), "w", encoding="utf-8") as f:
-        f.write("filename,pixel size(mm)\n")
-        f.write(f"{image_name},{px}\n")
+    with open(os.path.join(tmp_dir, "pixel_size.csv"), "w", encoding="utf-8", newline="") as f:
+        writer = csv.writer(f)
+        writer.writerow(["filename", "pixel size(mm)"])
+        writer.writerow([image_name, px])
 
     return tmp_dir
 
@@ -147,15 +157,15 @@ def parse_plane_answer(text: str) -> Optional[str]:
     return None
 
 
-def parse_brain_subplane_answer(text: str) -> Optional[str]:
+def _parse_abc_letter(text: str) -> Optional[str]:
     if not text:
         return None
 
     t = text.strip()
     patterns = [
-        r"final answer\s*[:：]\s*\(?([A-C])\)?",
-        r"answer\s*[:：]\s*\(?([A-C])\)?",
-        r"option\s*[:：]\s*\(?([A-C])\)?",
+        r"final answer\s*[:：]\s*\(?([A-C])\b",
+        r"answer\s*[:：]\s*\(?([A-C])\b",
+        r"option\s*[:：]\s*\(?([A-C])\b",
         r"^\s*\(?([A-C])\)?\s*$",
     ]
     for p in patterns:
@@ -163,14 +173,52 @@ def parse_brain_subplane_answer(text: str) -> Optional[str]:
         if m:
             return m.group(1).upper()
 
-    tl = t.lower()
-    if "cerebell" in tl:
-        return "A"
-    if "thalam" in tl:
-        return "B"
-    if "ventric" in tl:
-        return "C"
     return None
+
+
+def _brain_label(text: str) -> Optional[str]:
+    return BRAIN_CANONICAL_TO_OPTION.get(_normalize_brain_subplane(text))
+
+
+def _range_label(text: str) -> Optional[str]:
+    for key, (low, high) in GA_RANGES.items():
+        if re.search(rf"\b{low}\s*[-–—]\s*{high - 1}\b", text or ""):
+            return key
+    return None
+
+
+def parse_brain_subplane_answer(text: str) -> Optional[str]:
+    return _parse_abc_letter(text) or _brain_label(text)
+
+
+def parse_ga_range_answer(text: str) -> Optional[str]:
+    return _parse_abc_letter(text) or _range_label(text)
+
+
+def sample_choices(
+    sample: VQASample, defaults: Dict[str, str],
+) -> Tuple[Dict[str, str], Dict[str, str]]:
+    """Map canonical classes to the displayed letters of a complete option set."""
+    label = _brain_label if sample.task_name == "brain_subplane" else _range_label
+    shown = parse_options(" ".join(sample.options))
+    letters = {label(text): key for key, text in shown.items()}
+    if shown.keys() != defaults.keys() or letters.keys() != defaults.keys():
+        return defaults, {key: key for key in defaults}
+    return shown, letters
+
+
+def sample_answer_parser(
+    task_spec: TaskSpec, letters: Dict[str, str],
+) -> Callable[[str], Optional[str]]:
+    """An explicit letter already refers to the displayed options. Only remap label text."""
+    if all(key == letter for key, letter in letters.items()):
+        return task_spec.answer_parser
+
+    def parse(text: str) -> Optional[str]:
+        return _parse_abc_letter(text) or letters.get(task_spec.answer_parser(text))
+
+    return parse
+
 
 def parse_yesno_answer(text: str) -> Optional[str]:
     if not text:
@@ -224,23 +272,10 @@ def parse_numeric_options(options: List[str]) -> Dict[str, float]:
     return out
 
 def parse_trimester_multi_answer(text: str) -> Optional[str]:
-    if not text:
-        return None
-
-    t = text.strip()
-
-    patterns = [
-        r"final answer\s*[:：]\s*\(?([A-C])\)?",
-        r"answer\s*[:：]\s*\(?([A-C])\)?",
-        r"option\s*[:：]\s*\(?([A-C])\)?",
-        r"^\s*\(?([A-C])\)?\s*$",
-    ]
-    for p in patterns:
-        m = re.search(p, t, flags=re.IGNORECASE)
-        if m:
-            return m.group(1).upper()
-
-    tl = t.lower()
+    letter = _parse_abc_letter(text)
+    if letter:
+        return letter
+    tl = (text or "").lower()
     if "first trimester" in tl:
         return "A"
     if "second trimester" in tl:

@@ -21,7 +21,7 @@ class QueryType(str, Enum):
 class TaskType(str, Enum):
     """Concrete task identifier resolved by the Coordinator.
 
-    The ten ``specific`` values mirror the keys of ``TASK_SPECS`` inside
+    The ``specific`` values mirror the keys of ``TASK_SPECS`` inside
     :mod:`fetusagents.specific`; the two ``general`` values describe the
     open-ended workflows wrapped from :mod:`fetusagents.core`.
     """
@@ -32,6 +32,7 @@ class TaskType(str, Enum):
     BRAIN_SUBPLANE_BINARY = "brain_subplane_binary"
     GA_TRIMESTER_BINARY = "ga_trimester_binary"
     GA_TRIMESTER_MULTI = "ga_trimester_multi"
+    GA_RANGE_MULTI = "ga_range_multi"
     HC_ESTIMATION_PIXEL = "hc_estimation_pixel"
     AC_ESTIMATION_PIXEL = "ac_estimation_pixel"
     AOP_BINARY = "aop_binary"
@@ -49,6 +50,7 @@ class TaskType(str, Enum):
             cls.BRAIN_SUBPLANE_BINARY,
             cls.GA_TRIMESTER_BINARY,
             cls.GA_TRIMESTER_MULTI,
+            cls.GA_RANGE_MULTI,
             cls.HC_ESTIMATION_PIXEL,
             cls.AC_ESTIMATION_PIXEL,
             cls.AOP_BINARY,

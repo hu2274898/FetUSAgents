@@ -9,6 +9,7 @@ from __future__ import annotations
 import re
 from typing import Any, Dict, List, Optional
 
+from ..vqa_inputs import BRAIN_CANONICAL_TO_OPTION, BRAIN_OPTION_TO_TEXT
 from .rag import _try_get_rag, build_rag_query
 from .types import AgentVote, KnowledgeStore, ToolDecision, VQASample
 
@@ -21,23 +22,11 @@ PLANE_OPTION_TO_TEXT = {
     "D": "Fetal thorax",
 }
 
-BRAIN_OPTION_TO_TEXT = {
-    "A": "Trans-cerebellum",
-    "B": "Trans-thalamic",
-    "C": "Trans-ventricular",
-}
-
 PLANE_CANONICAL_TO_OPTION = {
     "abdomen": "A",
     "femur": "B",
     "brain": "C",
     "thorax": "D",
-}
-
-BRAIN_CANONICAL_TO_OPTION = {
-    "trans-cerebellum": "A",
-    "trans-thalamic": "B",
-    "trans-ventricular": "C",
 }
 
 YESNO_OPTION_TO_TEXT = {
@@ -100,7 +89,7 @@ def collect_knowledge(
     detail = tool_decision.tool_detail or {}
     for key in (
         "pred_pixel", "recommended_total_weeks", "recommended_aop_deg",
-        "predicted_trimester", "tool1_plane", "tool2_plane",
+        "predicted_trimester", "predicted_ga_range", "pixel_size_mm", "tool1_plane", "tool2_plane",
         "tool1_label", "tool2_label", "tool3_label",
         "final_label", "predicted_label", "target_label",
         "option_map", "note", "threshold_deg",

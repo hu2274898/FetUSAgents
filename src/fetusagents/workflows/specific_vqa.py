@@ -25,6 +25,7 @@ from typing import Any, Dict, List, Optional
 from ..config import FetUSConfig, load_config
 from ..coordinator import Coordinator
 from ..schemas import CoordinatorDecision, QueryType, Report, TaskType, WorkflowResult
+from ..vqa_inputs import BRAIN_OPTION_TO_TEXT, GA_RANGE_OPTION_TO_TEXT, GA_TASKS, ga_pixel_size
 
 
 _DEFAULT_OPTION_TO_TEXT: Dict[str, Dict[str, str]] = {
@@ -35,13 +36,10 @@ _DEFAULT_OPTION_TO_TEXT: Dict[str, Dict[str, str]] = {
         "D": "Fetal thorax",
     },
     "plane_binary": {"A": "Yes", "B": "No"},
-    "brain_subplane": {
-        "A": "Trans-thalamic",
-        "B": "Trans-cerebellar",
-        "C": "Trans-ventricular",
-    },
+    "brain_subplane": BRAIN_OPTION_TO_TEXT,
     "brain_subplane_binary": {"A": "Yes", "B": "No"},
     "ga_trimester_binary": {"A": "Yes", "B": "No"},
+    "ga_range_multi": GA_RANGE_OPTION_TO_TEXT,
     "ga_trimester_multi": {
         "A": "First trimester",
         "B": "Second trimester",
@@ -84,7 +82,8 @@ def run_single(
 
     Parameters mirror the high-level CLI; if ``decision`` is omitted, the
     Coordinator is invoked to resolve ``task_type`` from ``question`` and
-    ``options``.
+    ``options``. For GA, pass the image's mm/pixel as ``metadata['pixel_size']``
+    or state the spacing in the question.
     """
     cfg = cfg or load_config()
     # The Coordinator may use the LLM allocator before the heavy workflow
@@ -97,11 +96,18 @@ def run_single(
             options=options,
             mode="specific",
             task_name=task_name,
+            routing_strategy="rules" if dry_run else "auto",
         )
     options = _options_for(decision.task_type, decision.parsed_options or (options or {}))
+    metadata = dict(metadata or {})
+    if decision.task_type.value in GA_TASKS:
+        metadata["pixel_size"] = ga_pixel_size(question, metadata.get("pixel_size"))
 
     if dry_run:
-        return _mock_result(image_path, question, options, decision)
+        result = _mock_result(image_path, question, options, decision)
+        if decision.task_type.value in GA_TASKS:
+            result.tool_outputs["tool_detail"]["pixel_size_mm"] = metadata["pixel_size"]
+        return result
 
     return asyncio.run(
         _run_single_async(
@@ -109,7 +115,7 @@ def run_single(
             question=question,
             options=options,
             decision=decision,
-            metadata=metadata or {},
+            metadata=metadata,
             cfg=cfg,
         )
     )

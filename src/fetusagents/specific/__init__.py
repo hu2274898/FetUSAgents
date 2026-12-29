@@ -9,8 +9,8 @@ Layout::
     rag.py                RAGRetriever + build_rag_query
     knowledge.py          Option maps + collect_knowledge + extract_reason_from_voter
     parsers.py            Answer parsers, normalisers, dataset loader, helpers
-    tools_for_sample.py   load_tools_from_demo + 10 run_*_tool_for_sample
-    experts.py            SpecificExpert + build_specific_experts (10 expert agents)
+    tools_for_sample.py   load_tools_from_demo + run_*_tool_for_sample
+    experts.py            SpecificExpert + build_specific_experts
     pipeline.py           build_agents + solve_one_sample + TASK_SPECS
 """
 from __future__ import annotations
@@ -66,6 +66,7 @@ from .parsers import (
     normalize_space,
     parse_abcd_answer,
     parse_brain_subplane_answer,
+    parse_ga_range_answer,
     parse_numeric_options,
     parse_plane_answer,
     parse_trimester_multi_answer,
@@ -81,6 +82,7 @@ from .tools_for_sample import (
     run_aop_binary_tool_for_sample,
     run_brain_subplane_binary_tool_for_sample,
     run_brain_subplane_tool_for_sample,
+    run_ga_range_multi_tool_for_sample,
     run_ga_trimester_binary_tool_for_sample,
     run_ga_trimester_multi_tool_for_sample,
     run_hc_pixel_tool_for_sample,
@@ -124,13 +126,14 @@ __all__ = [
     "extract_target_trimester_from_question",
     "get_consensus_answer", "load_vqa_dataset", "make_mm_message",
     "normalize_brain_subplane_label", "normalize_plane_label", "normalize_space",
-    "parse_abcd_answer", "parse_brain_subplane_answer", "parse_numeric_options",
+    "parse_abcd_answer", "parse_brain_subplane_answer", "parse_ga_range_answer", "parse_numeric_options",
     "parse_plane_answer", "parse_trimester_multi_answer", "parse_yesno_answer",
     "pick_closest_option_letter", "trimester_from_total_weeks",
     # tool runners
     "load_tools_from_demo",
     "run_ac_pixel_tool_for_sample", "run_aop_binary_tool_for_sample",
     "run_brain_subplane_binary_tool_for_sample", "run_brain_subplane_tool_for_sample",
+    "run_ga_range_multi_tool_for_sample",
     "run_ga_trimester_binary_tool_for_sample", "run_ga_trimester_multi_tool_for_sample",
     "run_hc_pixel_tool_for_sample", "run_plane_binary_tool_for_sample",
     "run_plane_tool_for_sample", "run_stomach_volume_pixel_tool_for_sample",

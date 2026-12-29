@@ -26,7 +26,7 @@
 
 **GA Multi** uses three gestational-age ranges in weeks across 511 images. A covers
 `[20, 27)` (365), B covers `[27, 33)` (102), and C covers `[33, 39)` (44).
-Use the answer key in this file. The `ga_trimester_multi` parser applies to
+Use `ga_range_multi` with this file. The `ga_trimester_multi` parser applies to
 the [previous trimester version](https://github.com/hu2274898/FetUSAgents/blob/e7b749b1c3729c3a7abbeba6aa141ea6261147c8/FetUS-VQA/vqa_GA_multi.json).
 
 **AC and HC** include the original pixel questions used for VQA evaluation
@@ -133,6 +133,33 @@ python -m fetusagents \
   --output_dir outputs/vqa_plane \
   --save_report
 ```
+
+When omitting options, specify the task with `--task_name`. For
+`brain_subplane`, the defaults match the released questions
+(`A` Trans-cerebellum, `B` Trans-thalamic, `C` Trans-ventricular).
+
+For a GA question, supply the spacing of the input image in mm per pixel.
+This example uses the value for `337_HC.png` in the released GA Multi file.
+
+```bash
+PYTHONPATH=src python -m fetusagents \
+  --task_name ga_range_multi \
+  --input /path/to/337_HC.png \
+  --query "Based on this fetal ultrasound image, which range contains the estimated gestational age?" \
+  --pixel_size 0.1192 \
+  --output_dir outputs/ga_range
+```
+
+The single-image Python API accepts `metadata={"pixel_size": 0.1192}`.
+The CLI and API can also read a spacing such as `0.1192 mm/pixel` in the
+question. Missing, invalid or conflicting spacings stop GA processing.
+Add `--dry_run` to inspect the resolved options and
+`tool_outputs.tool_detail.pixel_size_mm` in `result.json` without running models.
+
+For batch evaluation, `load_vqa_dataset` reads each GA record's `pixel_size`
+directly from JSON. Use `ga_range_multi` for the published GA Multi file and
+`ga_trimester_binary` for GA Binary. The range tool leaves the answer unset
+if its estimate falls outside the three supported intervals.
 
 ### 5.2 Open-ended image caption
 

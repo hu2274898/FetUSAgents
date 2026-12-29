@@ -30,6 +30,7 @@ _TASK_DESCRIPTIONS: Dict[TaskType, str] = {
     TaskType.BRAIN_SUBPLANE_BINARY: "yes/no verification of the brain subplane named in the question",
     TaskType.GA_TRIMESTER_BINARY: "yes/no verification of a named gestational trimester",
     TaskType.GA_TRIMESTER_MULTI: "selection among first, second, and third trimester",
+    TaskType.GA_RANGE_MULTI: "selection among gestational-age ranges of 20–26, 27–32, and 33–38 completed weeks",
     TaskType.HC_ESTIMATION_PIXEL: "fetal head-circumference estimation in pixels",
     TaskType.AC_ESTIMATION_PIXEL: "fetal abdominal-circumference estimation in pixels",
     TaskType.AOP_BINARY: "AoP/delivery-outcome binary question, usually around the 120-degree threshold",

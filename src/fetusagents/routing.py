@@ -30,17 +30,15 @@ def parse_options(query: str) -> Dict[str, str]:
     if not query:
         return {}
 
-    paren_pattern = re.compile(r"\(([A-Da-d])\)\s*([^()]+?)(?=\s*\(([A-Da-d])\)|$)", re.DOTALL)
-    matches = paren_pattern.findall(query)
-    if matches:
-        return {letter.upper(): text.strip().rstrip(".") for letter, text, _ in matches}
-
-    dotted_pattern = re.compile(
-        r"(?<![A-Za-z])([A-D])[\.\)]\s+([^A-D\n]+?)(?=\s+[A-D][\.\)]\s+|$)", re.DOTALL
-    )
-    dotted = dotted_pattern.findall(query)
-    if len(dotted) >= 2:
-        return {letter.upper(): text.strip().rstrip(".") for letter, text in dotted}
+    # Split only at option markers. GA options contain parentheses of their
+    # own, e.g. "(A) 20–26 completed weeks (20 ≤ GA < 27)".
+    for pattern in (r"\(([A-Da-d])\)", r"(?<![A-Za-z(])([A-D])[.)](?=\s)"):
+        parts = re.split(pattern, query)
+        if len(parts) >= 5:
+            return {
+                letter.upper(): text.strip().rstrip(",.;").strip()
+                for letter, text in zip(parts[1::2], parts[2::2])
+            }
 
     lower = query.lower()
     if "yes" in lower and "no" in lower and re.search(r"\byes\s*/\s*no\b|\byes\b.*\bno\b", lower):
@@ -99,7 +97,7 @@ def looks_like_open_ended(query: str) -> bool:
 _TASK_KEYWORDS: List[Tuple[str, List[str]]] = [
     ("aop_binary", [
         "angle of progression", "aop", "vaginal delivery", "cesarean",
-        "instrumental delivery", "120", "instrumental",
+        "instrumental delivery", "120°", "120 degrees", "instrumental",
     ]),
     ("hc_estimation_pixel", [
         "head circumference", "hc circumference", " hc ", "fetal head circumference",
@@ -113,8 +111,13 @@ _TASK_KEYWORDS: List[Tuple[str, List[str]]] = [
         "stomach", "gastric bubble", "fetal stomach", "stomach area", "stomach volume",
     ]),
     ("brain_subplane", [
-        "trans-thalamic", "trans-cerebellar", "trans-ventricular",
+        "trans-thalamic", "trans-cerebellar", "trans-cerebellum", "trans-ventricular",
         "brain plane", "cranial plane", "brain subplane",
+    ]),
+    ("ga_range_multi", [
+        "gestational-age range", "gestational-age interval",
+        "gestational age range", "gestational age interval",
+        "range contains the estimated gestational age", "completed weeks", "ga range",
     ]),
     ("ga_trimester_multi", [
         "which trimester", "pregnancy stage", "trimester is this",
@@ -146,7 +149,9 @@ def infer_specific_task(query: str, options: Dict[str, str]) -> Tuple[str, float
     if options_blob:
         haystack = haystack + " " + options_blob
 
-    binary_opts = set(o.lower() for o in options.values()) == {"yes", "no"} if options else False
+    binary_opts = len(options) == 2 and {
+        re.split(r"\W", o.strip().lower(), maxsplit=1)[0] for o in options.values()
+    } == {"yes", "no"}
 
     best_task = "plane_classification"
     best_score = 0

@@ -17,6 +17,7 @@ from typing import Optional
 from .config import load_config
 from .coordinator import Coordinator
 from .schemas import QueryType, WorkflowResult
+from .vqa_inputs import GA_TASKS, positive_pixel_size
 
 
 def build_arg_parser() -> argparse.ArgumentParser:
@@ -29,6 +30,10 @@ def build_arg_parser() -> argparse.ArgumentParser:
         ),
     )
     p.add_argument("--query", required=True, help="User question or instruction.")
+    p.add_argument(
+        "--pixel_size", "--pixel-size", type=positive_pixel_size, metavar="MM_PER_PIXEL",
+        help="Single-image GA pixel spacing in mm/pixel, e.g. 0.1192.",
+    )
     p.add_argument(
         "--input",
         default="",
@@ -103,12 +108,15 @@ def _dispatch(args: argparse.Namespace) -> WorkflowResult:
     decision = Coordinator().route(
         query=args.query,
         input_path=args.input,
-        mode=args.mode,
+        mode="specific" if args.pixel_size is not None and args.mode == "auto" else args.mode,
         task_name=args.task_name,
         # A dry run must remain network-free and reproducible.
         routing_strategy="rules" if args.dry_run else args.router,
     )
     logging.info("coordinator decision: %s", json.dumps(decision.to_dict(), ensure_ascii=False))
+
+    if args.pixel_size is not None and decision.task_type.value not in GA_TASKS:
+        raise ValueError("--pixel_size requires a specific GA task. Check --task_name.")
 
     if decision.query_type is QueryType.SPECIFIC:
         from .workflows import specific_vqa
@@ -117,6 +125,7 @@ def _dispatch(args: argparse.Namespace) -> WorkflowResult:
             image_path=args.input,
             question=args.query,
             task_name=args.task_name,
+            metadata={"pixel_size": args.pixel_size} if args.pixel_size is not None else None,
             cfg=cfg,
             dry_run=args.dry_run,
             decision=decision,

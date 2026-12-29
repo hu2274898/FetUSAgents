@@ -20,6 +20,8 @@ from autogen_agentchat.agents import AssistantAgent
 from autogen_agentchat.messages import MultiModalMessage
 from autogen_ext.models.openai import OpenAIChatCompletionClient
 
+from ..vqa_inputs import GA_RANGE_OPTION_TO_TEXT
+
 # Schemas / data classes
 from .types import (
     AgentVote,
@@ -52,9 +54,12 @@ from .parsers import (
     normalize_space,
     parse_abcd_answer,
     parse_brain_subplane_answer,
+    parse_ga_range_answer,
     parse_plane_answer,
     parse_trimester_multi_answer,
     parse_yesno_answer,
+    sample_answer_parser,
+    sample_choices,
 )
 
 # Tool agents (one per task) — registered as ToolAgent instances so
@@ -103,6 +108,13 @@ def _vqa(rel: str) -> str:
 
 def _data(rel: str) -> str:
     return os.path.join(_DATA_DIR, rel)
+
+
+def _ga_range_json() -> str:
+    if "FETUSAGENTS_VQA_DIR" in os.environ:
+        flat = _vqa("vqa_GA_multi.json")
+        return flat if os.path.isfile(flat) else _vqa("GA_estimation/vqa_ga_range_multi.json")
+    return str(Path(__file__).resolve().parents[3] / "FetUS-VQA" / "vqa_GA_multi.json")
 
 
 TASK_SPECS: Dict[str, TaskSpec] = {
@@ -155,6 +167,15 @@ TASK_SPECS: Dict[str, TaskSpec] = {
         allowed_letters=("A", "B", "C", "D"),
         answer_parser=parse_abcd_answer,
         expert=SPECIFIC_EXPERTS["hc_estimation_pixel"],
+    ),
+    "ga_range_multi": TaskSpec(
+        name="ga_range_multi",
+        vqa_json=_ga_range_json(),
+        default_image_dir=_data("CSM-for-fetal-HC-measurement-main/data/HC18_dataset_real_hc18/training_set"),
+        option_to_text=GA_RANGE_OPTION_TO_TEXT,
+        allowed_letters=("A", "B", "C"),
+        answer_parser=parse_ga_range_answer,
+        expert=SPECIFIC_EXPERTS["ga_range_multi"],
     ),
     "ga_trimester_multi": TaskSpec(
     name="ga_trimester_multi",
@@ -277,6 +298,12 @@ def build_agents(model_client: OpenAIChatCompletionClient, task_spec: TaskSpec) 
         "If an explanation or confidence is requested, report the decisive "
         "evidence and main limitation concisely."
     )
+
+    if task_spec.name == "ga_range_multi":
+        voter_common_prompt += (
+            "\nFor ga_range_multi, use the completed-week intervals shown in the "
+            "options. A single image may be inconclusive."
+        )
 
     voter_roles = {
         "voter_1": (
@@ -505,6 +532,10 @@ async def solve_one_sample(sample: VQASample, agents: Dict[str, AssistantAgent])
 
     task_spec = TASK_SPECS[sample.task_name]
     option_to_text = task_spec.option_to_text
+    answer_parser = task_spec.answer_parser
+    if sample.task_name in ("brain_subplane", "ga_range_multi"):
+        option_to_text, letters = sample_choices(sample, option_to_text)
+        answer_parser = sample_answer_parser(task_spec, letters)
 
     allocator_text = f"Task: {sample.task_name}\nReason: task is specified by CLI."
     task_type = sample.task_name
@@ -531,7 +562,7 @@ async def solve_one_sample(sample: VQASample, agents: Dict[str, AssistantAgent])
     async def run_voter(voter_name: str) -> AgentVote:
         voter_prompt = make_mm_message(voter_text_prompt, sample.image_path)
         raw = await run_text_agent(agents[voter_name], voter_prompt)
-        letter = task_spec.answer_parser(raw)
+        letter = answer_parser(raw)
         return AgentVote(
             agent_name=voter_name,
             answer_letter=letter,
@@ -616,7 +647,7 @@ async def solve_one_sample(sample: VQASample, agents: Dict[str, AssistantAgent])
     )
     checker_prompt = make_mm_message(checker_prompt_text, sample.image_path)
     checker_text = await run_text_agent(agents["checker"], checker_prompt)
-    final_answer = task_spec.answer_parser(checker_text)
+    final_answer = answer_parser(checker_text)
     route = "checker_decision"
     if final_answer is None:
         if tool_decision.tool_answer_letter is not None:

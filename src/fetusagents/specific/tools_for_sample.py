@@ -26,6 +26,7 @@ try:
 except Exception:
     cv2 = None
 
+from ..vqa_inputs import GA_RANGES, GA_RANGE_OPTION_TO_TEXT, positive_pixel_size
 from .types import ToolDecision, VQASample
 from .knowledge import (
     BRAIN_CANONICAL_TO_OPTION,
@@ -46,6 +47,7 @@ from .parsers import (
     normalize_plane_label,
     parse_numeric_options,
     pick_closest_option_letter,
+    sample_choices,
     trimester_from_total_weeks,
 )
 
@@ -236,8 +238,12 @@ def run_brain_subplane_tool_for_sample(sample: VQASample) -> ToolDecision:
             final_label = l3
             note = "fallback to vit"
 
-        final_letter = BRAIN_CANONICAL_TO_OPTION.get(final_label) if final_label else None
-        final_text = BRAIN_OPTION_TO_TEXT.get(final_letter) if final_letter else None
+        final_letter = BRAIN_CANONICAL_TO_OPTION.get(final_label)
+        labels = BRAIN_OPTION_TO_TEXT
+        if sample.task_name == "brain_subplane":
+            labels, letters = sample_choices(sample, labels)
+            final_letter = letters.get(final_letter)
+        final_text = labels.get(final_letter)
 
         return ToolDecision(
             used_tool=True,
@@ -300,9 +306,12 @@ def run_brain_subplane_binary_tool_for_sample(sample: VQASample) -> ToolDecision
         },
     )
 
-def run_ga_trimester_binary_tool_for_sample(sample: VQASample) -> ToolDecision:
+
+def _ga_estimate(sample: VQASample) -> Dict[str, Any]:
+    """Run all GA tools with the same image spacing, before applying task-specific cutoffs."""
+    spacing = positive_pixel_size(sample.pixel_size)
     tools = load_tools_from_demo()
-    tmp_dir = ensure_single_image_case_dir(sample.image_path, pixel_size_mm=sample.pixel_size)
+    tmp_dir = ensure_single_image_case_dir(sample.image_path, pixel_size_mm=spacing)
 
     try:
         result1 = tools["run_ga_algo1_tool"](tmp_dir)
@@ -347,47 +356,40 @@ def run_ga_trimester_binary_tool_for_sample(sample: VQASample) -> ToolDecision:
             recommended_total_weeks = vals[0][1]
             source_note = f"single-tool fallback: {vals[0][0]}"
 
-        target_trimester = extract_target_trimester_from_question(sample.question)
-        predicted_trimester = None if recommended_total_weeks is None else trimester_from_total_weeks(recommended_total_weeks)
-
-        if target_trimester is None or predicted_trimester is None:
-            return ToolDecision(
-                used_tool=True,
-                tool_name="ga_trimester_binary_via_ga_tools",
-                tool_answer_letter=None,
-                tool_answer_text=None,
-                tool_detail={
-                    "tool1_raw": r1,
-                    "tool2_raw": r2,
-                    "tool3_raw": r3,
-                    "recommended_total_weeks": recommended_total_weeks,
-                    "target_trimester": target_trimester,
-                    "predicted_trimester": predicted_trimester,
-                    "note": "could not determine target trimester or GA prediction",
-                },
-            )
-
-        final_letter = "A" if predicted_trimester == target_trimester else "B"
-        final_text = YESNO_OPTION_TO_TEXT[final_letter]
-
-        return ToolDecision(
-            used_tool=True,
-            tool_name="ga_trimester_binary_via_ga_tools",
-            tool_answer_letter=final_letter,
-            tool_answer_text=final_text,
-            tool_detail={
-                "tool1_raw": r1,
-                "tool2_raw": r2,
-                "tool3_raw": r3,
-                "recommended_total_weeks": recommended_total_weeks,
-                "target_trimester": target_trimester,
-                "predicted_trimester": predicted_trimester,
-                "decision_source": source_note,
-                "note": "A=Yes if predicted trimester matches target trimester, else B=No",
-            },
-        )
+        return {
+            "pixel_size_mm": spacing,
+            "tool1_raw": r1,
+            "tool2_raw": r2,
+            "tool3_raw": r3,
+            "recommended_total_weeks": recommended_total_weeks,
+            "decision_source": source_note,
+        }
     finally:
         shutil.rmtree(tmp_dir, ignore_errors=True)
+
+
+def run_ga_trimester_binary_tool_for_sample(sample: VQASample) -> ToolDecision:
+    detail = _ga_estimate(sample)
+    weeks = detail["recommended_total_weeks"]
+    target = extract_target_trimester_from_question(sample.question)
+    predicted = trimester_from_total_weeks(weeks) if weeks is not None else None
+    letter = None
+    if target is not None and predicted is not None:
+        letter = "A" if predicted == target else "B"
+    return ToolDecision(
+        used_tool=True,
+        tool_name="ga_trimester_binary_via_ga_tools",
+        tool_answer_letter=letter,
+        tool_answer_text=YESNO_OPTION_TO_TEXT.get(letter),
+        tool_detail={
+            **detail,
+            "target_trimester": target,
+            "predicted_trimester": predicted,
+            "note": ("A=Yes if predicted trimester matches target trimester, else B=No"
+                     if letter else "could not determine target trimester or GA prediction"),
+        },
+    )
+
 
 def run_hc_pixel_tool_for_sample(sample: VQASample) -> ToolDecision:
     tools = load_tools_from_demo()
@@ -437,96 +439,46 @@ def run_hc_pixel_tool_for_sample(sample: VQASample) -> ToolDecision:
         shutil.rmtree(tmp_dir, ignore_errors=True)
 
 def run_ga_trimester_multi_tool_for_sample(sample: VQASample) -> ToolDecision:
-    tools = load_tools_from_demo()
-    tmp_dir = ensure_single_image_case_dir(sample.image_path, pixel_size_mm=sample.pixel_size)
+    detail = _ga_estimate(sample)
+    weeks = detail["recommended_total_weeks"]
+    predicted = trimester_from_total_weeks(weeks) if weeks is not None else None
+    letter = {"first": "A", "second": "B", "third": "C"}.get(predicted)
+    return ToolDecision(
+        used_tool=True,
+        tool_name="ga_trimester_multi_via_ga_tools",
+        tool_answer_letter=letter,
+        tool_answer_text=TRIMESTER_OPTION_TO_TEXT.get(letter),
+        tool_detail={
+            **detail,
+            "predicted_trimester": predicted,
+            "note": "A=First, B=Second, C=Third" if letter else "could not determine GA prediction",
+        },
+    )
 
-    try:
-        result1 = tools["run_ga_algo1_tool"](tmp_dir)
-        result2 = tools["run_ga_algo2_tool"](tmp_dir)
-        result3 = tools["run_ga_algo3_tool"](tmp_dir)
 
-        fname = os.path.basename(sample.image_path)
-        r1 = result1.per_image.get(fname, {}) if getattr(result1, "per_image", None) else {}
-        r2 = result2.per_image.get(fname, {}) if getattr(result2, "per_image", None) else {}
-        r3 = result3.per_image.get(fname, {}) if getattr(result3, "per_image", None) else {}
+def run_ga_range_multi_tool_for_sample(sample: VQASample) -> ToolDecision:
+    detail = _ga_estimate(sample)
+    weeks = detail["recommended_total_weeks"]
+    letter = next(
+        (key for key, (low, high) in GA_RANGES.items() if weeks is not None and low <= weeks < high),
+        None,
+    )
+    labels, letters = sample_choices(sample, GA_RANGE_OPTION_TO_TEXT)
+    letter = letters.get(letter)
+    answer = labels.get(letter)
+    return ToolDecision(
+        used_tool=True,
+        tool_name="ga_range_multi_via_ga_tools",
+        tool_answer_letter=letter,
+        tool_answer_text=answer,
+        tool_detail={
+            **detail,
+            "predicted_ga_range": answer,
+            "note": ("Three-tool GA ensemble mapped to completed-week range"
+                     if letter else "GA estimate unavailable or outside [20, 39) weeks"),
+        },
+    )
 
-        vals = []
-        if r1.get("total_weeks") is not None:
-            vals.append(("ga_algo1", float(r1["total_weeks"]), 1.0))
-        if r2.get("total_weeks") is not None:
-            vals.append(("ga_algo2", float(r2["total_weeks"]), 2.0))
-        if r3.get("total_weeks") is not None:
-            vals.append(("ga_algo3", float(r3["total_weeks"]), 1.0))
-
-        recommended_total_weeks = None
-        source_note = "no valid ga output"
-
-        if len(vals) >= 2:
-            best_pair = None
-            best_diff = None
-            for i in range(len(vals)):
-                for j in range(i + 1, len(vals)):
-                    diff = abs(vals[i][1] - vals[j][1])
-                    if best_diff is None or diff < best_diff:
-                        best_diff = diff
-                        best_pair = (vals[i], vals[j])
-
-            if best_pair is not None and best_diff is not None and best_diff <= 1.5:
-                v1, v2 = best_pair
-                recommended_total_weeks = (v1[1] * v1[2] + v2[1] * v2[2]) / (v1[2] + v2[2])
-                source_note = f"pair-vote agreement: {v1[0]} + {v2[0]}"
-            else:
-                wsum = sum(v[2] for v in vals)
-                recommended_total_weeks = sum(v[1] * v[2] for v in vals) / wsum
-                source_note = "weighted-mean fallback"
-        elif len(vals) == 1:
-            recommended_total_weeks = vals[0][1]
-            source_note = f"single-tool fallback: {vals[0][0]}"
-
-        if recommended_total_weeks is None:
-            return ToolDecision(
-                used_tool=True,
-                tool_name="ga_trimester_multi_via_ga_tools",
-                tool_answer_letter=None,
-                tool_answer_text=None,
-                tool_detail={
-                    "tool1_raw": r1,
-                    "tool2_raw": r2,
-                    "tool3_raw": r3,
-                    "recommended_total_weeks": None,
-                    "predicted_trimester": None,
-                    "note": "could not determine GA prediction",
-                },
-            )
-
-        predicted_trimester = trimester_from_total_weeks(recommended_total_weeks)
-
-        trimester_to_letter = {
-            "first": "A",
-            "second": "B",
-            "third": "C",
-        }
-
-        final_letter = trimester_to_letter.get(predicted_trimester)
-        final_text = TRIMESTER_OPTION_TO_TEXT.get(final_letter) if final_letter else None
-
-        return ToolDecision(
-            used_tool=True,
-            tool_name="ga_trimester_multi_via_ga_tools",
-            tool_answer_letter=final_letter,
-            tool_answer_text=final_text,
-            tool_detail={
-                "tool1_raw": r1,
-                "tool2_raw": r2,
-                "tool3_raw": r3,
-                "recommended_total_weeks": recommended_total_weeks,
-                "predicted_trimester": predicted_trimester,
-                "decision_source": source_note,
-                "note": "A=First, B=Second, C=Third",
-            },
-        )
-    finally:
-        shutil.rmtree(tmp_dir, ignore_errors=True)
 
 def run_aop_binary_tool_for_sample(sample: VQASample) -> ToolDecision:
     tools = load_tools_from_demo()
